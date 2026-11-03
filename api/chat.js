@@ -13,7 +13,8 @@ const DEFAULT_MODEL = 'gpt-5-nano';
 const DEFAULT_BASE_URL = 'https://api.openai.com/v1';
 const UNKNOWN_ANSWER = "I don't have verified information about that in Omar's portfolio, CV, or GitHub.";
 const GREETING_ANSWER = "Hi, I'm Omar Salama's AI Portfolio Assistant. Ask me about Omar's AI projects, skills, experience, education, certifications, or GitHub work.";
-const CASUAL_ANSWER = "I'm doing well, thanks for asking. I'm ready to answer questions about Omar's portfolio, CV, AI projects, skills, experience, or GitHub work.";
+const CASUAL_ANSWER = "I'm Omar Salama's AI Portfolio Assistant. I answer questions about his professional background, projects, skills, and CV.";
+const UNAVAILABLE_ANSWER = 'The assistant is temporarily unable to generate an answer. Please try again in a moment.';
 const THANKS_ANSWER = "You're welcome!";
 const ACKNOWLEDGEMENT_ANSWER = "Got it. Ask me anything about Omar's portfolio, CV, projects, or experience.";
 const CV_ANSWER = "You can view or download Omar's CV below.";
@@ -223,6 +224,17 @@ function isGreeting(message) {
   return /^(hi|hello|hey|good morning|good afternoon|good evening)\.?$/i.test(message.trim());
 }
 
+function conversationIntent(message) {
+  const normalized = message.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9'\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  const subject = normalized.replace(/^(?:(?:hi|hello|hey|good morning|good afternoon|good evening)\s+)+/, '').replace(/^(?:please|can you|could you|would you)\s+/, '');
+  // Mixed professional requests must keep their knowledge-retrieval path.
+  if (/\b(omar|salama|project|projects|cv|resume|experience|education|skills|shifaa|bosla)\b/.test(subject)) return null;
+  if (/\b(your (?:name|identity|role|purpose|capabilities)|who (?:are you|am i speaking|is this)|introduce yourself|what (?:are you|can you do)|how (?:can|do) you help)\b/.test(subject)) return 'identity';
+  if (isGreeting(message) || !subject) return 'greeting';
+  if (isCasualConversation(message) || /^(?:how are you|how're you|how are you doing|how is it going)$/.test(subject)) return 'casual';
+  return null;
+}
+
 function isCasualConversation(message) {
   const normalized = message.trim();
   return /^(how are you|how're you|what can you do|thanks|thank you|who are you)\??$/i.test(normalized) ||
@@ -300,21 +312,11 @@ function limitAnswerLength(answer, maxWords = MAX_ANSWER_WORDS) {
 
     const clipped = words.slice(0, remaining).join(' ');
     const sentenceEnd = Math.max(clipped.lastIndexOf('.'), clipped.lastIndexOf('!'), clipped.lastIndexOf('?'));
-    clippedLines.push(sentenceEnd >= Math.floor(clipped.length * 0.55) ? clipped.slice(0, sentenceEnd + 1) : clipped);
+    if (sentenceEnd >= 0) clippedLines.push(clipped.slice(0, sentenceEnd + 1));
+    else if (!clippedLines.length) clippedLines.push(`${clipped.replace(/[,;:]$/, '')}...`);
     break;
   }
   return clippedLines.join('\n').trim();
-}
-
-function cleanContent(content) {
-  return String(content || '')
-    .replace(/\s+/g, ' ')
-    .replace(/\b(Repo|Demo|Paper|Code|Live Demo)\b/g, '')
-    .trim();
-}
-
-function specificProjects(chunks) {
-  return chunks.filter(chunk => chunk.type === 'project' && chunk.title !== 'Featured Projects');
 }
 
 function selectContextChunks(chunks, limit = 6) {
@@ -330,65 +332,8 @@ function selectContextChunks(chunks, limit = 6) {
     if (isProfessionalDocument) hasProfessionalDocument = true;
   };
 
-  // Broad recruiter questions need a project proof point alongside biography.
-  add(chunks.find(chunk => chunk.type === 'project'));
   chunks.forEach(add);
   return selected;
-}
-
-function primaryProject(chunks) {
-  const projects = specificProjects(chunks);
-  return projects.find(chunk => /graduation|flagship/i.test(chunk.metadata?.badge || chunk.content)) || projects[0];
-}
-
-function referencedProject(chunks, history) {
-  const historyText = history.map(item => item.content).join(' ').toLowerCase();
-  return specificProjects(chunks).find(chunk => historyText.includes(chunk.title.toLowerCase()));
-}
-
-function focusedProjectExcerpt(project) {
-  if (!project) return '';
-  const content = cleanContent(project.content)
-    .replace(project.title, '')
-    .split(/\b(?:Problem|Solution|Architecture|Results|Impact|Future Work)\b/i)[0]
-    .trim();
-  return content.slice(0, 600);
-}
-
-function extractiveFallback(message, chunks, history = []) {
-  const normalized = message.toLowerCase();
-  const primary = chunks.find(chunk => (normalized.includes('shifaa') && chunk.title.toLowerCase().includes('shifaa')) || (normalized.includes('bosla') && chunk.title.toLowerCase().includes('bosla'))) || chunks[0];
-  if (!primary) return UNKNOWN_ANSWER;
-
-  const referenced = referencedProject(chunks, history);
-  const primaryCandidate = primaryProject(chunks);
-
-  if (normalized.includes('technolog') && normalized.includes('project')) {
-    const project = referenced || primaryCandidate;
-    if (project) {
-      const technologies = project.metadata?.technologies || [];
-      return technologies.length
-        ? `${project.title} uses ${technologies.join(', ')}.`
-        : `${project.title}\n${focusedProjectExcerpt(project)}`;
-    }
-  }
-
-  if (normalized.includes('skill') || normalized.includes('technolog')) {
-    const skills = chunks.find(chunk => chunk.type === 'skill') || primary;
-    return cleanContent(skills.content).split('. ').slice(0, 4).join('. ') + '.';
-  }
-
-  if (normalized.includes('project')) {
-    if (normalized.includes('significant') || normalized.includes('flagship')) {
-      if (primaryCandidate) return `${primaryCandidate.title}\n${focusedProjectExcerpt(primaryCandidate)}`;
-    }
-    const projects = specificProjects(chunks)
-      .slice(0, 5)
-      .map(chunk => `- ${chunk.title}: ${cleanContent(chunk.content).split('. ')[0]}.`);
-    return projects.length ? `Verified AI projects I found:\n${projects.join('\n')}` : UNKNOWN_ANSWER;
-  }
-
-  return cleanContent(primary.content).split('. ').slice(0, 5).join('. ') + '.';
 }
 
 export default async function handler(req, res) {
@@ -414,12 +359,13 @@ export default async function handler(req, res) {
 
     if (!message) return res.status(400).json({ error: 'empty_message' });
     if (message.length > MAX_MESSAGE_LENGTH) return res.status(413).json({ error: 'message_too_long' });
-    if (isGreeting(message)) {
+    const intent = conversationIntent(message);
+    if (intent === 'greeting') {
       remember(conversationId, 'user', message);
       remember(conversationId, 'assistant', GREETING_ANSWER);
       return res.status(200).json({ answer: GREETING_ANSWER, sources: [] });
     }
-    if (isCasualConversation(message)) {
+    if (intent === 'identity' || intent === 'casual') {
       const answer = isThanksMessage(message)
         ? THANKS_ANSWER
         : isAcknowledgementMessage(message)
@@ -451,10 +397,11 @@ export default async function handler(req, res) {
       return res.status(200).json({ answer, sources: resources });
     }
 
-    const previous = (conversations.get(conversationId) || []).slice(-2);
+    const previous = (conversations.get(conversationId) || []).slice(-MAX_HISTORY_MESSAGES);
+    const isFollowUp = /\b(it|its|that|those|these|them|more|expand|continue|first|second|third|which one)\b/i.test(message);
     const retrievalQuery = [
       message,
-      ...previous.filter(item => item.role === 'user').map(item => item.content)
+      ...(isFollowUp ? previous.slice(-2).map(item => item.content) : [])
     ].join(' ');
     const githubChunks = await refreshGithubKnowledge().catch(() => []);
     const retrieved = retrieveKnowledge(retrievalQuery, { chunks: undefined, limit: 8 }).concat(
@@ -481,9 +428,10 @@ export default async function handler(req, res) {
           providerRequestId: error.providerRequestId || null
         };
         debugLog('provider_fallback', { requestId, reason: 'provider_error_or_timeout', status: providerError.status });
-        answer = extractiveFallback(message, selected, previous);
+        answer = UNAVAILABLE_ANSWER;
       }
     }
+    answer = limitAnswerLength(normalizeAnswer(answer));
     if (isUnknownAnswer(answer)) answer = UNKNOWN_ANSWER;
 
     remember(conversationId, 'user', message);

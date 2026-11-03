@@ -16,6 +16,18 @@
   const messages = widget.querySelector('[data-chat-messages]');
   const suggestions = widget.querySelectorAll('[data-chat-suggestion]');
   const exportButton = widget.querySelector('[data-chat-export]');
+  let pending = false;
+  let followLatest = true;
+  messages.addEventListener('scroll', () => {
+    followLatest = messages.scrollHeight - messages.scrollTop - messages.clientHeight < 64;
+  }, { passive: true });
+
+  function setPending(value) {
+    pending = value;
+    form.querySelector('button').disabled = value;
+    suggestions.forEach(button => { button.disabled = value; });
+    messages.setAttribute('aria-busy', String(value));
+  }
 
   function setOpen(open) {
     widget.classList.toggle('chatbot-open', open);
@@ -296,6 +308,7 @@
   }
 
   async function ask(question) {
+    if (pending) return;
     const text = question.trim();
     if (!text) {
       appendMessage('Please type a question first.', 'assistant');
@@ -306,15 +319,21 @@
       return;
     }
 
+    widget.querySelector('.chat-suggestions')?.setAttribute('hidden', '');
+    setPending(true);
+    followLatest = true;
     appendMessage(text, 'user');
     updateExportAvailability();
     input.value = '';
     const thinking = appendMessage('Thinking...', 'assistant');
+    const controller = new AbortController();
+    const requestTimeout = window.setTimeout(() => controller.abort(), 35000);
 
     try {
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
         body: JSON.stringify({ message: text, conversationId })
       });
 
@@ -339,10 +358,15 @@
         data.diagnostics,
         data.sources
       ));
-      messages.scrollTop = messages.scrollHeight;
+      if (followLatest) messages.scrollTop = messages.scrollHeight;
       updateExportAvailability();
     } catch {
       thinking.replaceWith(messageNode("Sorry, I couldn't reach the AI assistant. Please try again.", 'assistant'));
+    } finally {
+      window.clearTimeout(requestTimeout);
+      setPending(false);
+      updateExportAvailability();
+      if (followLatest) messages.scrollTop = messages.scrollHeight;
     }
   }
 

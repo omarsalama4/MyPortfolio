@@ -85,6 +85,18 @@ await assertCase('acknowledgement stays conversational', 'ok', {
   answerIncludes: 'Got it.',
   expectedSourceCount: 0
 });
+for (const message of ['hi what is your name', 'Hello! Who are you?', 'Can you introduce yourself?', 'What is your purpose?', 'How can you help me?', 'What are your capabilities?']) {
+  await assertCase(`assistant conversation: ${message}`, message, {
+    expectProvider: false,
+    answerIncludes: "Omar Salama's AI Portfolio Assistant",
+    expectedSourceCount: 0
+  });
+}
+await assertCase('mixed greeting and project request keeps retrieval', 'Hi, tell me about Shifaa', {
+  expectProvider: true,
+  contextIncludes: ['Shifaa'],
+  expectedSourceCount: 0
+});
 await assertCase('CV download stays local and returns its document', 'download Omar\'s CV', {
   expectProvider: false,
   answerIncludes: 'CV below.',
@@ -128,10 +140,10 @@ await assertCase('unsupported topic avoids the provider', 'how is the weather?',
   answerIncludes: UNKNOWN_ANSWER,
   expectedSourceCount: 0
 });
-await assertCase('provider failure uses verified fallback', 'Tell me about Shifaa.', {
+await assertCase('provider failure never dumps raw knowledge', 'Tell me about Shifaa.', {
   expectProvider: true,
   providerMode: 'failure',
-  answerIncludes: 'Shifaa',
+  answerIncludes: 'temporarily unable',
   expectedSourceCount: 0
 });
 await assertCase('Bosla project request retrieves Bosla context', 'Tell me about Bosla.', {

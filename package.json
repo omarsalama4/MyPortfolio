@@ -6,10 +6,14 @@
   "scripts": {
     "build-knowledge": "node scripts/build-knowledge.js",
     "test:chatbot": "node scripts/test-chatbot.js",
-    "test:chatbot:routes": "node scripts/test-chatbot-routes.js"
+    "test:chatbot:routes": "node scripts/test-chatbot-routes.js",
+    "test:chatbot:retrieval": "node scripts/test-retrieval-relevance.js",
+    "test:chatbot:ui": "node scripts/test-chatbot-ui.cjs"
   },
   "dependencies": {
     "pdf-parse": "^1.1.1"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
 }
