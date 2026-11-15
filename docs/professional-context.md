@@ -1,6 +1,6 @@
 # Omar Salama - Professional Context
 
-**Last updated:** 2026-10-05  
+**Last updated:** 2026-11-15  
 **Purpose:** Reusable factual context for portfolio copy, CV tailoring, LinkedIn, recruiter conversations, the Ask Omar assistant, and project documentation.
 
 ## Source And Usage Rules
@@ -18,8 +18,9 @@ Do not invent metrics, client outcomes, deployment scale, adoption, revenue impa
 | Area | Primary evidence | Public evidence | Confidence | Public-use rule |
 |---|---|---|---|---|
 | Cultiv Bureau | User-supplied 2026 update and CV | No client workflow repository should be assumed public | High for responsibilities; unknown for outcomes | Describe responsibilities and technical patterns, not customer data or business impact |
+| Bitrix24 Stage-Gate & CRM Operations App | User-supplied 2026-11-15 spec (Cultiv Bureau) | Private client Bitrix24 app and Vercel backend | High for architecture, features, and end-to-end personal build | Keep client name and Bitrix24 workspace URL anonymous; describe engineering patterns only |
 | CohereVoice Studio | User-supplied 2026 update | `omarsalama4/coherevoice-studio` | High | Attribute third-party foundations and avoid model-authorship claims |
-| Resala Digitalization Platform | User-supplied 2026 update | No repository verified in this context | High for stated architecture work | Do not claim release, user count, or production adoption without evidence |
+| Resala Digitalization Platform | User-supplied 2026 update and local project source | `omarsalama4/Resala-Digitalization`; deployed web portal | High for implemented portal and donation flow | Do not claim user count, adoption, impact metrics, or that planned AI/RAG features are live |
 | TrueAgent | User-supplied 2026 update | No public implementation verified in this context | High for product and architecture design | Do not call it a deployed agent product |
 | Ask Omar | Local portfolio source and user-supplied update | `omarsalama4/MyPortfolio` | High | Call it curated or grounded retrieval; do not claim vector retrieval without implementation evidence |
 | Shifaa | CV, portfolio, and public repository | `omarelnokrashy/Shifaa-AI-Based-Patient-Monitoring-System` | High | State Omar's individual contribution; avoid clinical-readiness claims |
@@ -148,7 +149,7 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 ### Additional Prior Experience
 
 - **ApplAi, NLP Specialist / Operational Lead (October 2022 - August 2025):** Progressed through operational and NLP roles; led 12+ strategic meetings, secured three partnership/venue agreements, and delivered a deep-learning and NLP curriculum for 50+ participants.
-- **Dispute, IT Specialist (October 2024 - August 2025):** Managed DNS infrastructure and email automation campaigns.
+- **Dispute, IT Specialist (Seasonal, October 2024 - August 2025, Cairo, Egypt - Remote):** Set up and managed domain/DNS systems, configured Zoho Mail and employee email accounts, and executed bulk email campaigns to improve communication efficiency.
 - **Notopia, Full-Stack Developer (July 2024 - October 2024):** Built a Flutter, Next.js, and SQL e-commerce application; CV reports a 30% backend-processing-time reduction.
 
 ## Selected Projects
@@ -209,17 +210,21 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 
 ### Resala Digitalization Platform - Enterprise Management System
 
-**Date:** August 2026
+**Dates:** August 2026 - Present  
+**Organization:** Resala Charity, Heliopolis sorting branch (Farz MasrElGdyda)  
+**Repository:** <https://github.com/omarsalama4/Resala-Digitalization>  
+**Live portal:** <https://resala-digitalization-web-lovat.vercel.app>  
+**Public donation form:** <https://resala-digitalization-web-lovat.vercel.app/donate>
 
-- Centralized platform for volunteer management, committees, documents, and organizational operations.
-- Architected a Turborepo/pnpm monorepo with shared TypeScript types across the frontend and backend.
-- Built an Arabic/RTL-first frontend with Next.js, React, Tailwind CSS, Shadcn UI, and TanStack Query.
-- Developed a modular NestJS REST API using PostgreSQL, Prisma, Redis, and BullMQ.
-- Implemented MinIO / Cloudflare R2 document storage, pgvector semantic search, and OCR for organizational documents.
-- Implemented and tested RBAC, IDOR protection, authentication, background jobs, and disaster-recovery workflows.
-- Completed 12 development phases and UAT/security auditing.
+- Designed and built an Arabic/English, RTL/LTR digital operations portal for volunteer profiles, organizational structure, committees, positions, events, attendance, documents, and administrative reporting.
+- Built volunteer account access and a donation intake workflow that accepts signed-in or anonymous submissions, links donations to volunteers and organizational targets, and requires administrator approval or rejection.
+- Migrated historical donation records from spreadsheets, reconciled volunteer identities, preserved dates and evidence links, and brought historical records into searchable views and analytics.
+- Developed a TypeScript monorepo with a Next.js frontend, modular NestJS API, PostgreSQL/Prisma data model, role-based authorization, audit trails, and background-job infrastructure.
+- Added localized dashboards, donation charts and tables, receipt handling, payment-method links, and browser/API regression coverage; maintained deployment and CI workflows.
 
-**Stack:** `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Shadcn UI`, `NestJS`, `PostgreSQL`, `Prisma`, `pgvector`, `Redis`, `BullMQ`, `MinIO`, `Cloudflare R2`, `Docker`.
+**Status:** The web portal and public donation form are deployed. Do not infer usage, organizational impact, or completeness of every planned module from deployment. AI/RAG is part of the platform direction; do not present it as a verified live capability.
+
+**Stack:** `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `TanStack Query`, `NestJS`, `PostgreSQL`, `Prisma`, `Redis`, `BullMQ`, `Docker`, `Vercel`, `Render`, `Playwright`.
 
 ### TrueAgent - AI Employee And Multi-Agent Platform
 
@@ -243,7 +248,7 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 
 **Important boundary:** This is product, architecture, and contract work. Do not describe TrueAgent as launched or production-deployed, or the planned adapters as implemented, unless later evidence verifies those claims.
 
-- Designed multi-agent orchestration and AI employee architecture for CRM, ERP, API, and business-workflow interaction.
+- Designed autonomous multi-agent orchestration and AI employee architecture for CRM, ERP, API, and business-workflow interaction.
 - Defined capabilities and controls including RAG, tool calling, permissions, approvals, stop conditions, tracing, and observability.
 - Designed integration approaches for Bitrix24, Odoo, n8n, and related business systems.
 - Conducted competitor research across 70+ AI-agent and customer-support products.
@@ -296,6 +301,24 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 - Queue processing, locking, status tracking, duplicate prevention, retries, and error handling.
 
 This category avoids repeating individual internal workflows or exposing customer-specific details.
+
+### Bitrix24 Stage-Gate And CRM Operations App (Confidential Client)
+
+**Dates:** September 2026 - Present  
+**Context:** Cultiv Bureau client work; built end-to-end by Omar Salama (private repository and deployment).  
+
+- Built a custom **Bitrix24 local app** and custom-field popup interface (`JavaScript`, `HTML`, `CSS`) guiding agents through required Deal, Invoice, and Renewal questions—with conditional dependencies, pre-filled mapped answers, missing-field checks, and linked Deal/Company/Contact resolution—before completing stage transitions.
+- Engineered a serverless backend on **Vercel** (`JavaScript` functions) handling Bitrix session checks, field validation, writes to mapped Bitrix fields, optimistic post-save verification (detecting concurrent edits while the popup is open), and a 30-second temporary gate-completion window.
+- Built asynchronous state coordination, delayed gate cleanup, timeline audit comments, retry-capped comment verification (3 checks before escalating to an administrator review queue), and scheduled recovery checks using **Upstash Redis** and **Vercel Queue**.
+- Implemented an administrator setup and maintenance console supporting pipeline/stage requirement configuration, **Field Sync** (refreshing Bitrix dropdown choices and option IDs), field provisioning, audits, and comment-verification review.
+
+**Stack:** `Bitrix24 Local App / REST API`, `JavaScript`, `HTML`, `CSS`, `Vercel Serverless Functions`, `Upstash Redis`, `Vercel Queue`.
+
+**Confidentiality boundary:** Do not name the client, paste the internal Bitrix24 workspace URL, or expose client-specific stage/business terminology in CVs, portfolio pages, or external emails.
+
+**Public-safe summary**
+
+> Built a production Bitrix24 stage-gate and CRM operations app using JavaScript, Vercel serverless functions, Upstash Redis, and Vercel Queue to enforce required Deal/Invoice/Renewal data collection, synchronize dropdown mappings, and automate recovery checks and admin audit queues.
 
 ### Shifaa - Privacy-First Hospital Clinical Decision Support
 
@@ -405,7 +428,7 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 | Audience or role | Lead projects | Supporting projects | Avoid leading with |
 |---|---|---|---|
 | Applied AI Engineer | Cultiv, CohereVoice, Shifaa | Ask Omar, Liver Tumor AI, MAHE Credit Risk | Generic training certificates |
-| AI Automation Engineer | Cultiv, OCR to Odoo, Ask Omar, n8n templates | TrueAgent architecture, Resala | Standalone CV competitions |
+| AI Automation Engineer | Cultiv, Bitrix24 Stage-Gate App (anonymized), n8n templates, Ask Omar | TrueAgent architecture, Resala | Standalone CV competitions |
 | Agentic AI Engineer | TrueAgent architecture, Cultiv RAG, Ask Omar | GenAI for Education, n8n templates | Any unverified autonomous-agent claim |
 | Speech AI / LLM Product Engineer | CohereVoice, Article Summarizer, Ask Omar | Cultiv RAG work | Unrelated full-stack work |
 | Computer Vision / ML Engineer | Shifaa, Liver Tumor AI, Fruit & Food | ASU Racing, CohereVoice, MAHE Credit Risk | CRM workflows as the main proof |
@@ -419,8 +442,8 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 
 ### Resala Digitalization Platform
 
-- Architected an Arabic-first organizational platform with a TypeScript monorepo, Next.js frontend, NestJS API, PostgreSQL, Redis, BullMQ, pgvector, OCR, and object storage.
-- Implemented security and operability foundations including RBAC, IDOR protection, authentication, background jobs, UAT, and disaster-recovery work.
+- Built and deployed an Arabic/English NGO operations portal with volunteer accounts, organizational hierarchy, events, donation intake and administrator review, historical record migration, and localized analytics.
+- Architected its Next.js/NestJS/PostgreSQL monorepo with role-based access, audit logging, background jobs, and automated browser/API regression checks.
 
 ### Ask Omar
 
@@ -438,6 +461,11 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 ### Document Intelligence To Odoo
 
 - Built an Arabic/English document workflow using OCR, image preparation, schema-constrained JSON, confidence scoring, and LLM fallback before downstream Odoo integration.
+
+### Bitrix24 Stage-Gate & CRM Operations App (Confidential Client)
+
+- Built an internal Bitrix24 custom app (`JavaScript`, `Vercel`, `Upstash Redis`, `Vercel Queue`) that enforces conditional stage-gate questions across Deals, Invoices, and Renewals, checks for concurrent edits, and syncs dropdown mappings.
+- Added automated delayed gate cleanup, retry-capped timeline comment verification, scheduled recovery checks, and an administrator maintenance/review console.
 
 ## Education And Development
 
@@ -482,7 +510,7 @@ Professional-development program covering structured problem solving, MECE / iss
 
 ### Automation And Enterprise AI
 
-`n8n`, `Bitrix24`, `Odoo`, `CRM Automation`, `Business Process Automation`, `WhatsApp Cloud API`, `REST APIs`, `GraphQL`, `Webhooks`.
+`n8n`, `Bitrix24`, `Odoo`, `Zoho Mail`, `CRM Automation`, `Business Process Automation`, `WhatsApp Cloud API`, `REST APIs`, `GraphQL`, `Webhooks`.
 
 ### Document AI
 
@@ -490,7 +518,7 @@ Professional-development program covering structured problem solving, MECE / iss
 
 ### Backend, Data, And Infrastructure
 
-`Data Engineering`, `Node.js`, `NestJS`, `FastAPI`, `TypeScript`, `JavaScript`, `PostgreSQL`, `Prisma`, `Redis`, `BullMQ`, `pgvector`, `Docker`, `Docker Compose`, `AWS`, `Cloudflare Tunnels`, `Cloudflare R2`, `MinIO`.
+`Data Engineering`, `Node.js`, `NestJS`, `FastAPI`, `TypeScript`, `JavaScript`, `PostgreSQL`, `Prisma`, `Redis`, `Upstash Redis`, `BullMQ`, `Vercel`, `Vercel Queue`, `pgvector`, `Docker`, `Docker Compose`, `AWS`, `Cloudflare Tunnels`, `Cloudflare R2`, `MinIO`.
 
 ### Frontend
 
@@ -526,6 +554,7 @@ Professional-development program covering structured problem solving, MECE / iss
 
 - Do not call TrueAgent a deployed product; it is architecture and product work unless a verified launch is available.
 - Do not present internal Cultiv workflows, client data, or customer outcomes publicly without approval.
+- Keep confidential client names and internal Bitrix24 workspace URLs (such as the Bitrix24 Stage-Gate & CRM Operations App client) anonymous unless explicitly approved.
 - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved.
 - Do not claim Shifaa is clinically validated, approved, or hospital-ready.
 - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval.

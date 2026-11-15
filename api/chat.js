@@ -228,7 +228,7 @@ function conversationIntent(message) {
   const normalized = message.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9'\s]/g, ' ').replace(/\s+/g, ' ').trim();
   const subject = normalized.replace(/^(?:(?:hi|hello|hey|good morning|good afternoon|good evening)\s+)+/, '').replace(/^(?:please|can you|could you|would you)\s+/, '');
   // Mixed professional requests must keep their knowledge-retrieval path.
-  if (/\b(omar|salama|project|projects|cv|resume|experience|education|skills|shifaa|bosla)\b/.test(subject)) return null;
+  if (/\b(omar|salama|project|projects|cv|resume|experience|education|skills|shifaa|bosla|bitrix24|trueagent|resala|n8n|zoho)\b/.test(subject)) return null;
   if (/\b(your (?:name|identity|role|purpose|capabilities)|who (?:are you|am i speaking|is this)|introduce yourself|what (?:are you|can you do)|how (?:can|do) you help)\b/.test(subject)) return 'identity';
   if (isGreeting(message) || !subject) return 'greeting';
   if (isCasualConversation(message) || /^(?:how are you|how're you|how are you doing|how is it going)$/.test(subject)) return 'casual';

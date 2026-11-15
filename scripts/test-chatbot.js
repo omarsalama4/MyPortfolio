@@ -8,6 +8,8 @@ const questions = [
   'What is Omar\'s latest project?',
   'Tell me about Shifaa.',
   'Tell me about Bosla.',
+  'Tell me about Omar\'s Bitrix24 stage-gate project.',
+  'What is Omar\'s Zoho Mail experience?',
   'What technologies does Omar use?',
   'What is Omar\'s Computer Vision experience?',
   'What is Omar\'s Agentic AI experience?',

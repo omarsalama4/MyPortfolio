@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-16T13:43:26.910Z",
+  "generatedAt": "2026-11-15T15:21:34.326Z",
   "chunks": [
     {
       "id": "portfolio:about",
@@ -24,7 +24,7 @@
       "source": "portfolio",
       "type": "project",
       "title": "Featured Projects",
-      "content": "Featured Projects Flagship AI systems presented as compact case studies for fast technical review. Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations. GenAI Hackathon | Career AI Bosla - AI Career Discovery & Growth Platform Conversational AI career-discovery platform offering adaptive discovery dialogues, explainable career matching, personalized roadmaps, habit tracking, and grounded AI mentorship. React TypeScript Vite FastAPI Python PostgreSQL pgvector LLM APIs Vercel Live App Case study details Problem Students, graduates, and career changers face fragmented advice and struggle to find clear, actionable career direction. Solution An adaptive conversational discovery flow providing grounded career matches, interactive roadmaps, and habit-based follow-through. Architecture React + Vite frontend paired with a modular FastAPI backend, SQL persistence, pgvector semantic search, and configurable LLM providers with fallback. Personalization Grounds recommendations and AI mentor responses in user discovery answers, uploaded career documents, and public GitHub profile context. Reliability Engineered with provider fallback handling, API error feedback, offline cached-data access, and regression testing. Delivery Deployed on Vercel with dedicated production web and API services built for the GenAI Hackathon. 1st Place | Computer Vision Fruit & Food Segmentation and Calorie Estimation Segmentation, classification, few-shot recognition, and calorie estimation using EfficientNet-B4 + DeepLabV3+. 97.69% Val IoU PyTorch EfficientNet-B4 DeepLabV3+ Few-shot Recognition Code Live Demo Case study details Problem Food analysis needs object-level recognition before calories can be estimated reliably. Solution Segment food regions, classify items, support few-shot recognition, then estimate calories. Results 97.69% Validation IoU and 1st Place in the Ain Shams CV Course Competition. Lessons Strong segmentation quality is the foundation for trustworthy downstream nutrition estimates. Medical Imaging Liver Tumor AI - Real-Time Detection & Segmentation PyTorch + U-Net liver tumor segmentation pipeline for unseen patients using strict patient-level validation. 95% Accuracy 91.7% Dice PyTorch U-Net Medical AI Segmentation Live Demo Code Case study details Problem Medical segmentation can look strong while leaking patient data across splits. Solution Patient-independent validation with a U-Net segmentation pipeline. Results 95% accuracy and 91.7% Dice score. Impact Healthcare AI proof point with a deployed demo and reproducible code. NLP Research Article Summarizer Chatbot Conversational summarization and question-generation chatbot using Gemini 2.5 Flash API. Gemini API Streamlit NLP Question Generation ROUGE Evaluation Live Demo Code Paper Case study details Problem Readers need fast, contextual summaries and follow-up questions from long articles. Solution A Streamlit chatbot that summarizes, extracts topics, and generates context-aware questions. Research Built during the MAHE internship and connected to an NLP summarization paper. Future Work Add richer evaluation dashboards and source-grounded answer tracing. Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows. LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products. AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact.",
+      "content": "Featured Projects Flagship AI systems presented as compact case studies for fast technical review. Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations. GenAI Hackathon | Career AI Bosla - AI Career Discovery & Growth Platform Conversational AI career-discovery platform offering adaptive discovery dialogues, explainable career matching, personalized roadmaps, habit tracking, and grounded AI mentorship. React TypeScript Vite FastAPI Python PostgreSQL pgvector LLM APIs Vercel Live App Case study details Problem Students, graduates, and career changers face fragmented advice and struggle to find clear, actionable career direction. Solution An adaptive conversational discovery flow providing grounded career matches, interactive roadmaps, and habit-based follow-through. Architecture React + Vite frontend paired with a modular FastAPI backend, SQL persistence, pgvector semantic search, and configurable LLM providers with fallback. Personalization Grounds recommendations and AI mentor responses in user discovery answers, uploaded career documents, and public GitHub profile context. Reliability Engineered with provider fallback handling, API error feedback, offline cached-data access, and regression testing. Delivery Deployed on Vercel with dedicated production web and API services built for the GenAI Hackathon. 1st Place | Computer Vision Fruit & Food Segmentation and Calorie Estimation Segmentation, classification, few-shot recognition, and calorie estimation using EfficientNet-B4 + DeepLabV3+. 97.69% Val IoU PyTorch EfficientNet-B4 DeepLabV3+ Few-shot Recognition Code Live Demo Case study details Problem Food analysis needs object-level recognition before calories can be estimated reliably. Solution Segment food regions, classify items, support few-shot recognition, then estimate calories. Results 97.69% Validation IoU and 1st Place in the Ain Shams CV Course Competition. Lessons Strong segmentation quality is the foundation for trustworthy downstream nutrition estimates. Medical Imaging Liver Tumor AI - Real-Time Detection & Segmentation PyTorch + U-Net liver tumor segmentation pipeline for unseen patients using strict patient-level validation. 95% Accuracy 91.7% Dice PyTorch U-Net Medical AI Segmentation Live Demo Code Case study details Problem Medical segmentation can look strong while leaking patient data across splits. Solution Patient-independent validation with a U-Net segmentation pipeline. Results 95% accuracy and 91.7% Dice score. Impact Healthcare AI proof point with a deployed demo and reproducible code. NLP Research Article Summarizer Chatbot Conversational summarization and question-generation chatbot using Gemini 2.5 Flash API. Gemini API Streamlit NLP Question Generation ROUGE Evaluation Live Demo Code Paper Case study details Problem Readers need fast, contextual summaries and follow-up questions from long articles. Solution A Streamlit chatbot that summarizes, extracts topics, and generates context-aware questions. Research Built during the MAHE internship and connected to an NLP summarization paper. Future Work Add richer evaluation dashboards and source-grounded answer tracing. Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows. LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products. AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks. AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact.",
       "url": "https://omarsalama4.github.io/MyPortfolio/#projects",
       "metadata": {}
     },
@@ -161,6 +161,24 @@
       }
     },
     {
+      "id": "portfolio:project:bitrix24-stage-gate-crm-operations-app",
+      "source": "portfolio",
+      "type": "project",
+      "title": "Bitrix24 Stage-Gate & CRM Operations App",
+      "content": "AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks.",
+      "url": "https://omarsalama4.github.io/MyPortfolio/#projects",
+      "metadata": {
+        "badge": "AI Automation | CRM Operations",
+        "technologies": [
+          "JavaScript",
+          "Bitrix24 API",
+          "Vercel",
+          "Upstash Redis",
+          "Vercel Queue"
+        ]
+      }
+    },
+    {
       "id": "portfolio:project:sanitized-n8n-workflow-templates",
       "source": "portfolio",
       "type": "project",
@@ -183,7 +201,7 @@
       "source": "portfolio",
       "type": "skill",
       "title": "Technical Skills",
-      "content": "Technical Skills Core strengths for Applied AI, AI/ML, Computer Vision, and AI Automation roles. Programming Languages Python C++ TypeScript JavaScript C# Dart SQL AI & Machine Learning PyTorch TensorFlow Scikit-learn Hugging Face Transformers ONNX Runtime Graph Neural Networks Vision Transformers Computer Vision & NLP OpenCV Image Segmentation Object Detection Pose Estimation Optical Flow 3D Vision Transformers Gemini API RAG & AI Automation n8n RAG Prompt Engineering Embeddings Vector Similarity Search pgvector REST / GraphQL APIs Webhooks Bitrix24 CRM WhatsApp Cloud API JSON Validation Retry & Fallback Handling Data, Cloud & Engineering FastAPI PostgreSQL Pandas NumPy AWS SageMaker AWS Lambda Data Preprocessing Streamlit Git Linux Docker OOP Data Structures & Algorithms Leadership & Research Technical Leadership Cross-functional Collaboration Public Speaking Problem Solving Curriculum Design Research Writing",
+      "content": "Technical Skills Core strengths for Applied AI, AI/ML, Computer Vision, and AI Automation roles. Programming Languages Python C++ TypeScript JavaScript C# Dart SQL AI & Machine Learning PyTorch TensorFlow Scikit-learn Hugging Face Transformers ONNX Runtime Graph Neural Networks Vision Transformers Computer Vision & NLP OpenCV Image Segmentation Object Detection Pose Estimation Optical Flow 3D Vision Transformers Gemini API RAG & AI Automation n8n RAG Prompt Engineering Embeddings Vector Similarity Search pgvector REST / GraphQL APIs Webhooks Bitrix24 CRM Odoo Zoho Mail WhatsApp Cloud API JSON Validation Retry & Fallback Handling Data, Cloud & Engineering FastAPI PostgreSQL Vercel Upstash Redis Vercel Queue Pandas NumPy AWS SageMaker AWS Lambda Data Preprocessing Streamlit Git Linux Docker OOP Data Structures & Algorithms Leadership & Research Technical Leadership Cross-functional Collaboration Public Speaking Problem Solving Curriculum Design Research Writing",
       "url": "https://omarsalama4.github.io/MyPortfolio/#skills",
       "metadata": {}
     },
@@ -240,7 +258,7 @@
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Evidence Map",
-      "content": "Evidence Map Area Primary evidence Public evidence Confidence Public-use rule --- --- --- --- --- Cultiv Bureau User-supplied 2026 update and CV No client workflow repository should be assumed public High for responsibilities; unknown for outcomes Describe responsibilities and technical patterns, not customer data or business impact CohereVoice Studio User-supplied 2026 update omarsalama4/coherevoice-studio High Attribute third-party foundations and avoid model-authorship claims Resala Digitalization Platform User-supplied 2026 update No repository verified in this context High for stated architecture work Do not claim release, user count, or production adoption without evidence TrueAgent User-supplied 2026 update No public implementation verified in this context High for product and architecture design Do not call it a deployed agent product Ask Omar Local portfolio source and user-supplied update omarsalama4/MyPortfolio High Call it curated or grounded retrieval; do not claim vector retrieval without implementation evidence Shifaa CV, portfolio, and public repository omarelnokrashy/Shifaa-AI-Based-Patient-Monitoring-System High State Omar's individual contribution; avoid clinical-readiness claims Liver Tumor AI CV and public repository omarsalama4/liver-tumor-ai High Retain patient-independent-validation language; avoid hospital-readiness claims Article Summarizer CV and public repository omarsalama4/News-Summary-chatbot High Report benchmark numbers only as repository-reported results Fruit & Food CV and portfolio omarsalama4/AI-Calories-calculator High for CV metrics and award Do not extrapolate nutrition accuracy beyond reported validation IoU MAHE Multimodal Credit Risk CV ( OMAR SALAMA CV.docx ) Academic research under Prof. Ramakrishna High Frame as research into multimodal feature fusion, document understanding, and XAI; avoid claims of production bank deployment DEPI CV ( OMAR SALAMA CV.docx ) Initiative training and cohort projects High Frame as intensive AI/ML and data engineering training and cohort solution development",
+      "content": "Evidence Map Area Primary evidence Public evidence Confidence Public-use rule --- --- --- --- --- Cultiv Bureau User-supplied 2026 update and CV No client workflow repository should be assumed public High for responsibilities; unknown for outcomes Describe responsibilities and technical patterns, not customer data or business impact Bitrix24 Stage-Gate & CRM Operations App User-supplied 2026-11-15 spec (Cultiv Bureau) Private client Bitrix24 app and Vercel backend High for architecture, features, and end-to-end personal build Keep client name and Bitrix24 workspace URL anonymous; describe engineering patterns only CohereVoice Studio User-supplied 2026 update omarsalama4/coherevoice-studio High Attribute third-party foundations and avoid model-authorship claims Resala Digitalization Platform User-supplied 2026 update and local project source omarsalama4/Resala-Digitalization ; deployed web portal High for implemented portal and donation flow Do not claim user count, adoption, impact metrics, or that planned AI/RAG features are live TrueAgent User-supplied 2026 update No public implementation verified in this context High for product and architecture design Do not call it a deployed agent product Ask Omar Local portfolio source and user-supplied update omarsalama4/MyPortfolio High Call it curated or grounded retrieval; do not claim vector retrieval without implementation evidence Shifaa CV, portfolio, and public repository omarelnokrashy/Shifaa-AI-Based-Patient-Monitoring-System High State Omar's individual contribution; avoid clinical-readiness claims Liver Tumor AI CV and public repository omarsalama4/liver-tumor-ai High Retain patient-independent-validation language; avoid hospital-readiness claims Article Summarizer CV and public repository omarsalama4/News-Summary-chatbot High Report benchmark numbers only as repository-reported results Fruit & Food CV and portfolio omarsalama4/AI-Calories-calculator High for CV metrics and award Do not extrapolate nutrition accuracy beyond reported validation IoU MAHE Multimodal Credit Risk CV ( OMAR SALAMA CV.docx ) Academic research under Prof. Ramakrishna High Frame as research into multimodal feature fusion, document understanding, and XAI; avoid claims of production bank deployment DEPI CV ( OMAR SALAMA CV.docx ) Initiative training and cohort projects High Frame as intensive AI/ML and data engineering training and cohort solution development",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
@@ -320,7 +338,7 @@
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Additional Prior Experience",
-      "content": "Additional Prior Experience - ApplAi, NLP Specialist / Operational Lead (October 2022 - August 2025): Progressed through operational and NLP roles; led 12+ strategic meetings, secured three partnership/venue agreements, and delivered a deep-learning and NLP curriculum for 50+ participants. - Dispute, IT Specialist (October 2024 - August 2025): Managed DNS infrastructure and email automation campaigns. - Notopia, Full-Stack Developer (July 2024 - October 2024): Built a Flutter, Next.js, and SQL e-commerce application; CV reports a 30% backend-processing-time reduction.",
+      "content": "Additional Prior Experience - ApplAi, NLP Specialist / Operational Lead (October 2022 - August 2025): Progressed through operational and NLP roles; led 12+ strategic meetings, secured three partnership/venue agreements, and delivered a deep-learning and NLP curriculum for 50+ participants. - Dispute, IT Specialist (Seasonal, October 2024 - August 2025, Cairo, Egypt - Remote): Set up and managed domain/DNS systems, configured Zoho Mail and employee email accounts, and executed bulk email campaigns to improve communication efficiency. - Notopia, Full-Stack Developer (July 2024 - October 2024): Built a Flutter, Next.js, and SQL e-commerce application; CV reports a 30% backend-processing-time reduction.",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
@@ -360,7 +378,7 @@
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Resala Digitalization Platform - Enterprise Management System",
-      "content": "Resala Digitalization Platform - Enterprise Management System Date: August 2026 - Centralized platform for volunteer management, committees, documents, and organizational operations. - Architected a Turborepo/pnpm monorepo with shared TypeScript types across the frontend and backend. - Built an Arabic/RTL-first frontend with Next.js, React, Tailwind CSS, Shadcn UI, and TanStack Query. - Developed a modular NestJS REST API using PostgreSQL, Prisma, Redis, and BullMQ. - Implemented MinIO / Cloudflare R2 document storage, pgvector semantic search, and OCR for organizational documents. - Implemented and tested RBAC, IDOR protection, authentication, background jobs, and disaster-recovery workflows. - Completed 12 development phases and UAT/security auditing. Stack: Next.js , React , TypeScript , Tailwind CSS , Shadcn UI , NestJS , PostgreSQL , Prisma , pgvector , Redis , BullMQ , MinIO , Cloudflare R2 , Docker .",
+      "content": "Resala Digitalization Platform - Enterprise Management System Dates: August 2026 - Present Organization: Resala Charity, Heliopolis sorting branch (Farz MasrElGdyda) Repository: <https://github.com/omarsalama4/Resala-Digitalization Live portal: <https://resala-digitalization-web-lovat.vercel.app Public donation form: <https://resala-digitalization-web-lovat.vercel.app/donate - Designed and built an Arabic/English, RTL/LTR digital operations portal for volunteer profiles, organizational structure, committees, positions, events, attendance, documents, and administrative reporting. - Built volunteer account access and a donation intake workflow that accepts signed-in or anonymous submissions, links donations to volunteers and organizational targets, and requires administrator approval or rejection. - Migrated historical donation records from spreadsheets, reconciled volunteer identities, preserved dates and evidence links, and brought historical records into searchable views and analytics. - Developed a TypeScript monorepo with a Next.js frontend, modular NestJS API, PostgreSQL/Prisma data model, role-based authorization, audit trails, and background-job infrastructure. - Added localized dashboards, donation charts and tables, receipt handling, payment-method links, and browser/API regression coverage; maintained deployment and CI workflows. Status: The web portal and public donation form are deployed. Do not infer usage, organizational impact, or completeness of every planned module from deployment. AI/RAG is part of the platform direction; do not present it as a verified live capability. Stack: Next.js , React , TypeScript , Tailwind CSS , TanStack Query , NestJS , PostgreSQL , Prisma , Redis , BullMQ , Docker , Vercel , Render , Playwright .",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
@@ -370,7 +388,7 @@
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: TrueAgent - AI Employee And Multi-Agent Platform",
-      "content": "TrueAgent - AI Employee And Multi-Agent Platform Context: Cultiv Bureau product and architecture work. Role: AI-focused product and architecture contributor for TrueAgent, responsible primarily for AI design and implementation and related backend work when needed. Current delivery focus is Phase 1, Module 3 (AI Studio). Module 3 responsibilities - Define and maintain the provider-neutral AI contract between the TrueAgent backend/runtime and AI providers. - Own the AI-side design and planned implementation of OpenAI and OpenRouter adapters, prompt construction and context injection, agent runtime/model invocation, and model fallback behavior. - Coordinate the boundary with Backend: Backend remains responsible for authorization, tenant-scoped context, provider credential resolution, execution persistence, integration/function execution, and credit accounting. - Keep provider credentials out of AI request/result data and logs; use approved model-registry IDs and record the provider/model actually used for each attempt. - Treat model-generated Function calls as proposals for Backend authorization and execution; AI does not call CRM/ERP systems directly. Current project status (2026-10-05) - Prepared AI Contracts v1 as a proposed technical baseline, including versioned request/result, classification, provider-error, and usage envelopes; provider mappings; capability and model-resolution rules; and error-code guidance. - Produced a validated DOCX revision with the JSON Schema and complete examples embedded. The revision is in Docs/AI Contracts v1 validated.docx; Backend and AI sign-off remains pending. - The next Module 3 implementation assignment is the OpenAI/OpenRouter adapter layer and deterministic fake provider. Adapter code has not yet been implemented. Important boundary: This is product, architecture, and contract work. Do not describe TrueAgent as launched or production-deployed, or the planned adapters as implemented, unless later evidence verifies those claims. - Designed multi-agent orchestration and AI employee architecture for CRM, ERP, API, and business-workflow interaction. - Defined capabilities and controls including RAG, tool calling, permissions, approvals, stop conditions, tracing, and observability. - Designed integration approaches for Bitrix24, Odoo, n8n, and related business systems. - Conducted competitor research across 70+ AI-agent and customer-support products. - Produced product requirements, feature-comparison frameworks, architecture decisions, and UX concepts. - Explored a production-oriented stack using LangGraph, NestJS/FastAPI, PostgreSQL, Redis, Temporal, OpenTelemetry, Prometheus, and Grafana. Important boundary: This is product and architecture work. Do not describe it as a launched or production-deployed multi-agent platform unless a public, verified deployment is available. Architecture context - Agent layer: role-specific AI employees, tool calling, RAG, capability boundaries, stop conditions, and approval gates. - Application layer: API services considered in NestJS and FastAPI, with business-system adapters for Bitrix24, Odoo, and n8n. - State and workflow layer: PostgreSQL, Redis, and Temporal considered for durable state, queues, and long-running workflows. - Observability layer: OpenTelemetry, Prometheus, and Grafana considered for tracing, monitoring, and operational visibility. - Safety layer: permissions, approvals, structured outputs, and auditability were included in the architecture scope. Safe phrasing Defined a multi-agent enterprise-AI architecture with tool access, permissions, approvals, stop conditions, and observability requirements for CRM and ERP workflows.",
+      "content": "TrueAgent - AI Employee And Multi-Agent Platform Context: Cultiv Bureau product and architecture work. Role: AI-focused product and architecture contributor for TrueAgent, responsible primarily for AI design and implementation and related backend work when needed. Current delivery focus is Phase 1, Module 3 (AI Studio). Module 3 responsibilities - Define and maintain the provider-neutral AI contract between the TrueAgent backend/runtime and AI providers. - Own the AI-side design and planned implementation of OpenAI and OpenRouter adapters, prompt construction and context injection, agent runtime/model invocation, and model fallback behavior. - Coordinate the boundary with Backend: Backend remains responsible for authorization, tenant-scoped context, provider credential resolution, execution persistence, integration/function execution, and credit accounting. - Keep provider credentials out of AI request/result data and logs; use approved model-registry IDs and record the provider/model actually used for each attempt. - Treat model-generated Function calls as proposals for Backend authorization and execution; AI does not call CRM/ERP systems directly. Current project status (2026-10-05) - Prepared AI Contracts v1 as a proposed technical baseline, including versioned request/result, classification, provider-error, and usage envelopes; provider mappings; capability and model-resolution rules; and error-code guidance. - Produced a validated DOCX revision with the JSON Schema and complete examples embedded. The revision is in Docs/AI Contracts v1 validated.docx; Backend and AI sign-off remains pending. - The next Module 3 implementation assignment is the OpenAI/OpenRouter adapter layer and deterministic fake provider. Adapter code has not yet been implemented. Important boundary: This is product, architecture, and contract work. Do not describe TrueAgent as launched or production-deployed, or the planned adapters as implemented, unless later evidence verifies those claims. - Designed autonomous multi-agent orchestration and AI employee architecture for CRM, ERP, API, and business-workflow interaction. - Defined capabilities and controls including RAG, tool calling, permissions, approvals, stop conditions, tracing, and observability. - Designed integration approaches for Bitrix24, Odoo, n8n, and related business systems. - Conducted competitor research across 70+ AI-agent and customer-support products. - Produced product requirements, feature-comparison frameworks, architecture decisions, and UX concepts. - Explored a production-oriented stack using LangGraph, NestJS/FastAPI, PostgreSQL, Redis, Temporal, OpenTelemetry, Prometheus, and Grafana. Important boundary: This is product and architecture work. Do not describe it as a launched or production-deployed multi-agent platform unless a public, verified deployment is available. Architecture context - Agent layer: role-specific AI employees, tool calling, RAG, capability boundaries, stop conditions, and approval gates. - Application layer: API services considered in NestJS and FastAPI, with business-system adapters for Bitrix24, Odoo, and n8n. - State and workflow layer: PostgreSQL, Redis, and Temporal considered for durable state, queues, and long-running workflows. - Observability layer: OpenTelemetry, Prometheus, and Grafana considered for tracing, monitoring, and operational visibility. - Safety layer: permissions, approvals, structured outputs, and auditability were included in the architecture scope. Safe phrasing Defined a multi-agent enterprise-AI architecture with tool access, permissions, approvals, stop conditions, and observability requirements for CRM and ERP workflows.",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
@@ -396,7 +414,17 @@
       }
     },
     {
-      "id": "professional-context:shifaa-privacy-first-hospital-clinical-decision-support-18",
+      "id": "professional-context:bitrix24-stage-gate-and-crm-operations-app-confidential-client-18",
+      "source": "professional-context",
+      "type": "professional-context",
+      "title": "Professional Context: Bitrix24 Stage-Gate And CRM Operations App (Confidential Client)",
+      "content": "Bitrix24 Stage-Gate And CRM Operations App (Confidential Client) Dates: September 2026 - Present Context: Cultiv Bureau client work; built end-to-end by Omar Salama (private repository and deployment). - Built a custom Bitrix24 local app and custom-field popup interface ( JavaScript , HTML , CSS ) guiding agents through required Deal, Invoice, and Renewal questions—with conditional dependencies, pre-filled mapped answers, missing-field checks, and linked Deal/Company/Contact resolution—before completing stage transitions. - Engineered a serverless backend on Vercel ( JavaScript functions) handling Bitrix session checks, field validation, writes to mapped Bitrix fields, optimistic post-save verification (detecting concurrent edits while the popup is open), and a 30-second temporary gate-completion window. - Built asynchronous state coordination, delayed gate cleanup, timeline audit comments, retry-capped comment verification (3 checks before escalating to an administrator review queue), and scheduled recovery checks using Upstash Redis and Vercel Queue . - Implemented an administrator setup and maintenance console supporting pipeline/stage requirement configuration, Field Sync (refreshing Bitrix dropdown choices and option IDs), field provisioning, audits, and comment-verification review. Stack: Bitrix24 Local App / REST API , JavaScript , HTML , CSS , Vercel Serverless Functions , Upstash Redis , Vercel Queue . Confidentiality boundary: Do not name the client, paste the internal Bitrix24 workspace URL, or expose client-specific stage/business terminology in CVs, portfolio pages, or external emails. Public-safe summary Built a production Bitrix24 stage-gate and CRM operations app using JavaScript, Vercel serverless functions, Upstash Redis, and Vercel Queue to enforce required Deal/Invoice/Renewal data collection, synchronize dropdown mappings, and automate recovery checks and admin audit queues.",
+      "metadata": {
+        "generatedFrom": "docs/professional-context.md"
+      }
+    },
+    {
+      "id": "professional-context:shifaa-privacy-first-hospital-clinical-decision-support-19",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Shifaa - Privacy-First Hospital Clinical Decision Support",
@@ -406,7 +434,7 @@
       }
     },
     {
-      "id": "professional-context:liver-tumor-ai-detailed-evidence-19",
+      "id": "professional-context:liver-tumor-ai-detailed-evidence-20",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Liver Tumor AI - Detailed Evidence",
@@ -416,7 +444,7 @@
       }
     },
     {
-      "id": "professional-context:article-summarizer-chatbot-detailed-evidence-20",
+      "id": "professional-context:article-summarizer-chatbot-detailed-evidence-21",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Article Summarizer Chatbot - Detailed Evidence",
@@ -426,7 +454,7 @@
       }
     },
     {
-      "id": "professional-context:multimodal-ai-credit-risk-scoring-system-detailed-evidence-21",
+      "id": "professional-context:multimodal-ai-credit-risk-scoring-system-detailed-evidence-22",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Multimodal AI Credit-Risk Scoring System - Detailed Evidence",
@@ -436,7 +464,7 @@
       }
     },
     {
-      "id": "professional-context:fruit-and-food-segmentation-and-calorie-estimation-detailed-evidence-22",
+      "id": "professional-context:fruit-and-food-segmentation-and-calorie-estimation-detailed-evidence-23",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Fruit And Food Segmentation And Calorie Estimation - Detailed Evidence",
@@ -446,7 +474,7 @@
       }
     },
     {
-      "id": "professional-context:n8n-workflow-templates-detailed-evidence-23",
+      "id": "professional-context:n8n-workflow-templates-detailed-evidence-24",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: n8n Workflow Templates - Detailed Evidence",
@@ -456,7 +484,7 @@
       }
     },
     {
-      "id": "professional-context:other-portfolio-work-24",
+      "id": "professional-context:other-portfolio-work-25",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Other Portfolio Work",
@@ -466,17 +494,17 @@
       }
     },
     {
-      "id": "professional-context:project-selection-by-use-case-25",
+      "id": "professional-context:project-selection-by-use-case-26",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Project Selection By Use Case",
-      "content": "Project Selection By Use Case Audience or role Lead projects Supporting projects Avoid leading with --- --- --- --- Applied AI Engineer Cultiv, CohereVoice, Shifaa Ask Omar, Liver Tumor AI, MAHE Credit Risk Generic training certificates AI Automation Engineer Cultiv, OCR to Odoo, Ask Omar, n8n templates TrueAgent architecture, Resala Standalone CV competitions Agentic AI Engineer TrueAgent architecture, Cultiv RAG, Ask Omar GenAI for Education, n8n templates Any unverified autonomous-agent claim Speech AI / LLM Product Engineer CohereVoice, Article Summarizer, Ask Omar Cultiv RAG work Unrelated full-stack work Computer Vision / ML Engineer Shifaa, Liver Tumor AI, Fruit & Food ASU Racing, CohereVoice, MAHE Credit Risk CRM workflows as the main proof",
+      "content": "Project Selection By Use Case Audience or role Lead projects Supporting projects Avoid leading with --- --- --- --- Applied AI Engineer Cultiv, CohereVoice, Shifaa Ask Omar, Liver Tumor AI, MAHE Credit Risk Generic training certificates AI Automation Engineer Cultiv, Bitrix24 Stage-Gate App (anonymized), n8n templates, Ask Omar TrueAgent architecture, Resala Standalone CV competitions Agentic AI Engineer TrueAgent architecture, Cultiv RAG, Ask Omar GenAI for Education, n8n templates Any unverified autonomous-agent claim Speech AI / LLM Product Engineer CohereVoice, Article Summarizer, Ask Omar Cultiv RAG work Unrelated full-stack work Computer Vision / ML Engineer Shifaa, Liver Tumor AI, Fruit & Food ASU Racing, CohereVoice, MAHE Credit Risk CRM workflows as the main proof",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
     },
     {
-      "id": "professional-context:reusable-project-bullets-26",
+      "id": "professional-context:reusable-project-bullets-27",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Reusable Project Bullets",
@@ -486,7 +514,7 @@
       }
     },
     {
-      "id": "professional-context:coherevoice-studio-27",
+      "id": "professional-context:coherevoice-studio-28",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: CohereVoice Studio",
@@ -496,17 +524,17 @@
       }
     },
     {
-      "id": "professional-context:resala-digitalization-platform-28",
+      "id": "professional-context:resala-digitalization-platform-29",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Resala Digitalization Platform",
-      "content": "Resala Digitalization Platform - Architected an Arabic-first organizational platform with a TypeScript monorepo, Next.js frontend, NestJS API, PostgreSQL, Redis, BullMQ, pgvector, OCR, and object storage. - Implemented security and operability foundations including RBAC, IDOR protection, authentication, background jobs, UAT, and disaster-recovery work.",
+      "content": "Resala Digitalization Platform - Built and deployed an Arabic/English NGO operations portal with volunteer accounts, organizational hierarchy, events, donation intake and administrator review, historical record migration, and localized analytics. - Architected its Next.js/NestJS/PostgreSQL monorepo with role-based access, audit logging, background jobs, and automated browser/API regression checks.",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
     },
     {
-      "id": "professional-context:ask-omar-29",
+      "id": "professional-context:ask-omar-30",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Ask Omar",
@@ -516,7 +544,7 @@
       }
     },
     {
-      "id": "professional-context:shifaa-30",
+      "id": "professional-context:shifaa-31",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Shifaa",
@@ -526,7 +554,7 @@
       }
     },
     {
-      "id": "professional-context:multimodal-ai-credit-risk-scoring-system-mahe-31",
+      "id": "professional-context:multimodal-ai-credit-risk-scoring-system-mahe-32",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Multimodal AI Credit-Risk Scoring System (MAHE)",
@@ -536,7 +564,7 @@
       }
     },
     {
-      "id": "professional-context:document-intelligence-to-odoo-32",
+      "id": "professional-context:document-intelligence-to-odoo-33",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Document Intelligence To Odoo",
@@ -546,7 +574,17 @@
       }
     },
     {
-      "id": "professional-context:education-and-development-33",
+      "id": "professional-context:bitrix24-stage-gate-crm-operations-app-confidential-client-34",
+      "source": "professional-context",
+      "type": "professional-context",
+      "title": "Professional Context: Bitrix24 Stage-Gate & CRM Operations App (Confidential Client)",
+      "content": "Bitrix24 Stage-Gate & CRM Operations App (Confidential Client) - Built an internal Bitrix24 custom app ( JavaScript , Vercel , Upstash Redis , Vercel Queue ) that enforces conditional stage-gate questions across Deals, Invoices, and Renewals, checks for concurrent edits, and syncs dropdown mappings. - Added automated delayed gate cleanup, retry-capped timeline comment verification, scheduled recovery checks, and an administrator maintenance/review console.",
+      "metadata": {
+        "generatedFrom": "docs/professional-context.md"
+      }
+    },
+    {
+      "id": "professional-context:education-and-development-35",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Education And Development",
@@ -556,7 +594,7 @@
       }
     },
     {
-      "id": "professional-context:b-sc-computer-science-and-artificial-intelligence-dual-degree-34",
+      "id": "professional-context:b-sc-computer-science-and-artificial-intelligence-dual-degree-36",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: B.Sc. Computer Science And Artificial Intelligence (Dual Degree)",
@@ -566,7 +604,7 @@
       }
     },
     {
-      "id": "professional-context:mckinsey-forward-program-35",
+      "id": "professional-context:mckinsey-forward-program-37",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: McKinsey Forward Program",
@@ -576,7 +614,7 @@
       }
     },
     {
-      "id": "professional-context:certifications-awards-and-recognition-36",
+      "id": "professional-context:certifications-awards-and-recognition-38",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Certifications, Awards, And Recognition",
@@ -586,7 +624,7 @@
       }
     },
     {
-      "id": "professional-context:consolidated-skills-taxonomy-37",
+      "id": "professional-context:consolidated-skills-taxonomy-39",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Consolidated Skills Taxonomy",
@@ -596,7 +634,7 @@
       }
     },
     {
-      "id": "professional-context:ai-llm-and-agentic-systems-38",
+      "id": "professional-context:ai-llm-and-agentic-systems-40",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: AI, LLM, And Agentic Systems",
@@ -606,7 +644,7 @@
       }
     },
     {
-      "id": "professional-context:applied-ml-vision-nlp-and-speech-39",
+      "id": "professional-context:applied-ml-vision-nlp-and-speech-41",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Applied ML, Vision, NLP, And Speech",
@@ -616,7 +654,7 @@
       }
     },
     {
-      "id": "professional-context:llm-providers-and-frameworks-40",
+      "id": "professional-context:llm-providers-and-frameworks-42",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: LLM Providers And Frameworks",
@@ -626,17 +664,17 @@
       }
     },
     {
-      "id": "professional-context:automation-and-enterprise-ai-41",
+      "id": "professional-context:automation-and-enterprise-ai-43",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Automation And Enterprise AI",
-      "content": "Automation And Enterprise AI n8n , Bitrix24 , Odoo , CRM Automation , Business Process Automation , WhatsApp Cloud API , REST APIs , GraphQL , Webhooks .",
+      "content": "Automation And Enterprise AI n8n , Bitrix24 , Odoo , Zoho Mail , CRM Automation , Business Process Automation , WhatsApp Cloud API , REST APIs , GraphQL , Webhooks .",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
     },
     {
-      "id": "professional-context:document-ai-42",
+      "id": "professional-context:document-ai-44",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Document AI",
@@ -646,17 +684,17 @@
       }
     },
     {
-      "id": "professional-context:backend-data-and-infrastructure-43",
+      "id": "professional-context:backend-data-and-infrastructure-45",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Backend, Data, And Infrastructure",
-      "content": "Backend, Data, And Infrastructure Data Engineering , Node.js , NestJS , FastAPI , TypeScript , JavaScript , PostgreSQL , Prisma , Redis , BullMQ , pgvector , Docker , Docker Compose , AWS , Cloudflare Tunnels , Cloudflare R2 , MinIO .",
+      "content": "Backend, Data, And Infrastructure Data Engineering , Node.js , NestJS , FastAPI , TypeScript , JavaScript , PostgreSQL , Prisma , Redis , Upstash Redis , BullMQ , Vercel , Vercel Queue , pgvector , Docker , Docker Compose , AWS , Cloudflare Tunnels , Cloudflare R2 , MinIO .",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
     },
     {
-      "id": "professional-context:frontend-44",
+      "id": "professional-context:frontend-46",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Frontend",
@@ -666,7 +704,7 @@
       }
     },
     {
-      "id": "professional-context:testing-security-and-observability-45",
+      "id": "professional-context:testing-security-and-observability-47",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Testing, Security, And Observability",
@@ -676,7 +714,7 @@
       }
     },
     {
-      "id": "professional-context:architecture-46",
+      "id": "professional-context:architecture-48",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Architecture",
@@ -686,7 +724,7 @@
       }
     },
     {
-      "id": "professional-context:approved-messaging-47",
+      "id": "professional-context:approved-messaging-49",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Approved Messaging",
@@ -696,7 +734,7 @@
       }
     },
     {
-      "id": "professional-context:30-second-introduction-48",
+      "id": "professional-context:30-second-introduction-50",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: 30-Second Introduction",
@@ -706,7 +744,7 @@
       }
     },
     {
-      "id": "professional-context:linkedin-headline-49",
+      "id": "professional-context:linkedin-headline-51",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: LinkedIn Headline",
@@ -716,7 +754,7 @@
       }
     },
     {
-      "id": "professional-context:cv-headline-50",
+      "id": "professional-context:cv-headline-52",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: CV Headline",
@@ -726,7 +764,7 @@
       }
     },
     {
-      "id": "professional-context:github-bio-51",
+      "id": "professional-context:github-bio-53",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: GitHub Bio",
@@ -736,17 +774,17 @@
       }
     },
     {
-      "id": "professional-context:claims-to-avoid-or-qualify-52",
+      "id": "professional-context:claims-to-avoid-or-qualify-54",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Claims To Avoid Or Qualify",
-      "content": "Claims To Avoid Or Qualify - Do not call TrueAgent a deployed product; it is architecture and product work unless a verified launch is available. - Do not present internal Cultiv workflows, client data, or customer outcomes publicly without approval. - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved. - Do not claim Shifaa is clinically validated, approved, or hospital-ready. - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval. - Do not list McKinsey Forward as completed before the digital badge or certificate is earned. - Use \"FCIS Team Finalist\" for ArabCAB unless stronger placement evidence is available.",
+      "content": "Claims To Avoid Or Qualify - Do not call TrueAgent a deployed product; it is architecture and product work unless a verified launch is available. - Do not present internal Cultiv workflows, client data, or customer outcomes publicly without approval. - Keep confidential client names and internal Bitrix24 workspace URLs (such as the Bitrix24 Stage-Gate & CRM Operations App client) anonymous unless explicitly approved. - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved. - Do not claim Shifaa is clinically validated, approved, or hospital-ready. - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval. - Do not list McKinsey Forward as completed before the digital badge or certificate is earned. - Use \"FCIS Team Finalist\" for ArabCAB unless stronger placement evidence is available.",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }
     },
     {
-      "id": "professional-context:current-priorities-53",
+      "id": "professional-context:current-priorities-55",
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Current Priorities",

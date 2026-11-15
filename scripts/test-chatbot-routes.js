@@ -151,6 +151,16 @@ await assertCase('Bosla project request retrieves Bosla context', 'Tell me about
   contextIncludes: ['Bosla'],
   expectedSourceCount: 0
 });
+await assertCase('Bitrix24 stage-gate project retrieves anonymized project context', 'Tell me about Omar\'s Bitrix24 stage-gate project.', {
+  expectProvider: true,
+  contextIncludes: ['Bitrix24 Stage-Gate'],
+  expectedSourceCount: 0
+});
+await assertCase('Zoho Mail query retrieves Dispute experience context', 'Does Omar have Zoho Mail experience?', {
+  expectProvider: true,
+  contextIncludes: ['Zoho Mail'],
+  expectedSourceCount: 0
+});
 
 providerMode = 'success';
 const followUpConversationId = 'follow-up-context';
