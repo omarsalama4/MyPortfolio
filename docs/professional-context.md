@@ -406,7 +406,8 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 
 ### n8n Workflow Templates - Detailed Evidence
 
-**Repository:** <https://github.com/omarsalama4/n8n-workflows>
+**Repository:** <https://github.com/omarsalama4/n8n-workflows>  
+**Dates:** July 2026 - September 2026
 
 - Public repository contains sanitized workflow templates only; it intentionally excludes credentials, OCR-specific content, customer data, and employer-specific logic.
 - Use it as evidence of workflow structure, safe sharing practices, and automation patterns rather than proof of private customer deployments.
@@ -475,6 +476,7 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 ### Production AI Engineering Diploma (Route) - Currently Studying
 
 **Provider:** Route (Cairo, Egypt)  
+**Dates:** November 2026 - Present  
 **Status:** In progress; Omar is currently enrolled and studying this diploma.
 
 Diploma on taking AI from notebook to production: production Python project structure and reproducible workflows, and serving machine learning models as APIs with FastAPI. When asked what Omar is studying now, what course he is taking, or what he is learning currently, answer with this diploma.

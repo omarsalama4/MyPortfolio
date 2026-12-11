@@ -95,3 +95,5 @@ header { position:fixed; z-index:100; top:0; left:0; width:100%; border-bottom:1
 .chat-heading { margin:0 0 7px; color:var(--cyan); font:800 .76rem/1.25 "JetBrains Mono",monospace; letter-spacing:.04em; text-transform:uppercase; }
 .timeline-icon { display:grid; place-items:center; width:86px; height:86px; margin-bottom:16px; border:1px solid var(--line); border-radius:5px; color:var(--cyan); font-size:2.1rem; }
 @media (max-width:760px) { .timeline-icon { width:76px; height:76px; font-size:1.8rem; } }
+.certificate-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
+.certificate-actions .certificate-link { margin-top:0; }
