@@ -99,6 +99,12 @@ Omar currently works as an AI & Automation Engineer at Cultiv Bureau in Cairo, E
 
 > At Cultiv Bureau, Omar builds AI automation that connects LLM reasoning with business systems. The work spans RAG, OCR, CRM and ERP workflows, API/webhook integration, validation, error recovery, and client-facing solution design.
 
+### Freelance AI Automation Engineer
+
+**Dates:** November 2026 - Present
+
+- Building an AI automation MVP for a real-estate opportunity platform. Client details are confidential.
+
 ### Manipal Academy of Higher Education (MAHE) - NLP Research Assistant
 
 **Dates:** July 2025 - September 2025  
@@ -464,6 +470,13 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 **Ain Shams University and University of East London**  
 **Dates:** September 2022 - July 2026  
 **GPA:** 3.3 / 4.0
+
+### Production AI Engineering Diploma (Route) - Currently Studying
+
+**Provider:** Route (Cairo, Egypt)  
+**Status:** In progress; Omar is currently enrolled and studying this diploma.
+
+Diploma on taking AI from notebook to production: production Python project structure and reproducible workflows, and serving machine learning models as APIs with FastAPI. When asked what Omar is studying now, what course he is taking, or what he is learning currently, answer with this diploma.
 
 ### McKinsey Forward Program
 

@@ -127,7 +127,7 @@ await assertCase('location request uses contact context', 'where is Omar', {
 });
 await assertCase('project request uses project context', 'What AI projects has Omar built?', {
   expectProvider: true,
-  contextIncludes: ['Shifaa - AI-Based Patient Monitoring Platform'],
+  contextIncludes: ['ICON Panels Pricing & Quotation App'],
   expectedSourceCount: 0
 });
 await assertCase('latest-project request uses chronology context', "What is Omar's latest project?", {

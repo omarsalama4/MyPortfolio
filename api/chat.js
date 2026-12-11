@@ -404,7 +404,14 @@ export default async function handler(req, res) {
       ...(isFollowUp ? previous.slice(-2).map(item => item.content) : [])
     ].join(' ');
     const githubChunks = await refreshGithubKnowledge().catch(() => []);
-    const retrieved = retrieveKnowledge(retrievalQuery, { chunks: undefined, limit: 8 }).concat(
+    const lastUserQuestion = isFollowUp
+      ? [...previous].reverse().find(item => item.role === 'user')?.content || ''
+      : '';
+    const followUpTopic = lastUserQuestion
+      ? retrieveKnowledge(lastUserQuestion, { chunks: undefined, limit: 2 })
+      : [];
+    const retrieved = followUpTopic.concat(
+      retrieveKnowledge(retrievalQuery, { chunks: undefined, limit: 8 }),
       retrieveKnowledge(retrievalQuery, { chunks: githubChunks, limit: 2 })
     );
     const selected = selectContextChunks(retrieved);
