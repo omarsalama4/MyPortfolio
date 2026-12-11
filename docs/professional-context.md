@@ -104,6 +104,7 @@ Omar currently works as an AI & Automation Engineer at Cultiv Bureau in Cairo, E
 **Dates:** November 2026 - Present
 
 - Building an AI automation MVP for a real-estate opportunity platform. Client details are confidential.
+- The MVP screens land opportunities, collects rental offers, and prepares evidence-backed investment studies, with an approval step before any case moves forward.
 
 ### Manipal Academy of Higher Education (MAHE) - NLP Research Assistant
 

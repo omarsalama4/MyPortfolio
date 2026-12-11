@@ -93,4 +93,5 @@ header { position:fixed; z-index:100; top:0; left:0; width:100%; border-bottom:1
 .chat-resources a { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:34px; padding:7px 9px; border:1px solid var(--cyan); border-radius:5px; color:var(--cyan); font-size:.76rem; font-weight:800; text-decoration:none; }
 .chat-resources a:hover,.chat-resources a:focus-visible { color:#09212a; background:var(--cyan); outline:0; }
 .chat-heading { margin:0 0 7px; color:var(--cyan); font:800 .76rem/1.25 "JetBrains Mono",monospace; letter-spacing:.04em; text-transform:uppercase; }
-.projects-group-title { grid-column:1/-1; margin:18px 0 -4px; color:var(--muted); font:700 .72rem "JetBrains Mono",monospace; letter-spacing:.08em; text-transform:uppercase; }
+.timeline-icon { display:grid; place-items:center; width:86px; height:86px; margin-bottom:16px; border:1px solid var(--line); border-radius:5px; color:var(--cyan); font-size:2.1rem; }
+@media (max-width:760px) { .timeline-icon { width:76px; height:76px; font-size:1.8rem; } }
