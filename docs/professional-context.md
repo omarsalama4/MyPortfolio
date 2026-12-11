@@ -52,11 +52,11 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 
 ## Current Role, Job And Employer (Where Omar Works Now)
 
-Omar currently works at Cultiv Bureau in Cairo, Egypt (July 2026 - Present), building AI automation and RAG workflows that connect LLMs with CRM and ERP systems such as Bitrix24 and Odoo through n8n, APIs, and webhooks. Where Omar works now: Cultiv Bureau. When asked where he works, his current role, current job, current position, or current employer, answer with Cultiv Bureau. Shifaa is his Ain Shams University graduation project, not work done at Cultiv Bureau.
+Omar currently works as an AI & Automation Engineer at Cultiv Bureau in Cairo, Egypt (July 2026 - Present), building AI automation and RAG workflows that connect LLMs with CRM and ERP systems such as Bitrix24 and Odoo through n8n, APIs, and webhooks. Where Omar works now: Cultiv Bureau. When asked where he works, his current role, current job, current position, or current employer, answer with Cultiv Bureau. Shifaa is his Ain Shams University graduation project, not work done at Cultiv Bureau.
 
 ## Professional Experience
 
-### Cultiv Bureau - AI & Automation Engineer / Intern
+### Cultiv Bureau - AI & Automation Engineer
 
 **Dates:** July 2026 - Present  
 **Location:** Cairo, Egypt
@@ -454,14 +454,15 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 
 ### McKinsey Forward Program
 
-**Status:** In progress, 2026
+**Status:** Completed the Core Skills level in December 2026 and earned the McKinsey.org Forward Program badge on Credly.
 
-Professional-development program covering structured problem solving, MECE / issue-tree thinking, hypothesis-driven analysis, digital and AI fluency, adaptability, resilience, business communication, and stakeholder influence. Do not list a completion badge or certificate until earned.
+Professional-development program covering structured problem solving, MECE / issue-tree thinking, hypothesis-driven analysis, digital and AI fluency, adaptability, resilience, business communication, and stakeholder influence.
 
 ## Certifications, Awards, And Recognition
 
-- AWS Certified Machine Learning - Specialty, Amazon Web Services (May 2024).
-- HCIA-AI V3.5, Huawei (November 2023).
+- Exam Readiness: AWS Certified Machine Learning - Specialty, course completion certificate from AWS Training and Certification (June 2024). This is a course, not the AWS certification exam.
+- HCIA-AI V3.5 Course, Huawei Talent Online course certificate with a passing grade (September 2024). Huawei states it is not a Huawei certification.
+- System Design: Building Scalable Systems, Route course certificate, final quiz 94% (December 2026).
 - AI Professional Training, 120 hours, National Telecommunications Institute (November 2023).
 - Computer Vision Professional Training, ApplAi (July 2023).
 - ICPC ECPC Qualification (June 2023).
@@ -535,7 +536,8 @@ Professional-development program covering structured problem solving, MECE / iss
 - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved.
 - Do not claim Shifaa is clinically validated, approved, or hospital-ready.
 - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval.
-- Do not list McKinsey Forward as completed before the digital badge or certificate is earned.
+- McKinsey Forward: say "completed the Core Skills level" (December 2026); do not claim later levels.
+- Do not describe Omar as AWS certified or Huawei HCIA certified. Where the CV says "AWS Certified Machine Learning - Specialty" or "HCIA-AI V3.5", the verified credentials are the AWS Exam Readiness course and the HCIA-AI V3.5 course.
 - Use "FCIS Team Finalist" for ArabCAB unless stronger placement evidence is available.
 
 ## Current Priorities
