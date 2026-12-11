@@ -279,6 +279,19 @@ Omar currently works as an AI & Automation Engineer at Cultiv Bureau in Cairo, E
 
 This category avoids repeating individual internal workflows or exposing customer-specific details.
 
+### ICON Panels Pricing & Quotation App (Icon Egypt, Cultiv Bureau client)
+
+- Built a pricing and quotation app for ICON Panels (Icon Egypt), a building-panels and steel-products manufacturer, embedded in Bitrix24 as a Pricing tab on each sales Deal.
+- Salespeople add catalogue products (panels, corrugated sheets, steel deck, flashing) with options, colours, and quantities; entering a price or a discount calculates the other, including payment terms, freight, and transport.
+- Server-side pricing engine keeps material costs and margins out of the browser and saves each quotation as a fixed version with a checksum.
+- The cost team maintains prices in a Google Sheet and publishes them as a new price version; an Apps Script form edits products, materials, and options safely.
+- Approval workflow through the Bitrix24 REST API: writes figures to the Deal, moves pipeline stages, and creates multi-level discount approval requests; printing is blocked until the current version is approved, and interrupted requests resume safely.
+- A4 quotation export to PDF and Excel; local preview mode with a simulated Bitrix24.
+
+**Stack:** `JavaScript`, `Bitrix24 JS SDK`, `Node.js 22`, `TypeScript`, `Fastify`, `PostgreSQL`, `Zod`, `ExcelJS`, `Vitest`, `Google Sheets API`, `Google Apps Script`, `GitHub Actions`, `nginx`.
+
+**Status:** Deployed to production in December 2026, in final testing before go-live. Not an AI product; the work is CRM automation and integrations. Do not share the client's Bitrix24 address or server details.
+
 ### Bitrix24 Stage-Gate And CRM Operations App (Confidential Client)
 
 **Dates:** September 2026 - Present  
