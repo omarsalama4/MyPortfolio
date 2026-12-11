@@ -49,7 +49,7 @@ npm run test:chatbot:routes
 
 `test:chatbot` validates verified knowledge retrieval. `test:chatbot:routes` mocks the provider and validates routing, conversation handling, grounded context, and failure fallback. Manual production checks are documented in [docs/chatbot-test-scenarios.md](docs/chatbot-test-scenarios.md).
 
-For deployment diagnostics, call `/api/health`. During a short investigation only, set `CHATBOT_DEBUG=true`; logs omit API keys and full conversation content.
+For deployment diagnostics, call `/api/health`; it reports only whether the assistant is up and configured. During a short investigation only, set `CHATBOT_DEBUG=true` to add provider and model details there; logs omit API keys and full conversation content.
 
 ## Contact
 
