@@ -537,7 +537,7 @@ Professional-development program covering structured problem solving, MECE / iss
 - Do not claim Shifaa is clinically validated, approved, or hospital-ready.
 - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval.
 - McKinsey Forward: say "completed the Core Skills level" (December 2026); do not claim later levels.
-- Do not describe Omar as AWS certified or Huawei HCIA certified. Where the CV says "AWS Certified Machine Learning - Specialty" or "HCIA-AI V3.5", the verified credentials are the AWS Exam Readiness course and the HCIA-AI V3.5 course.
+- Do not describe Omar as AWS certified or Huawei HCIA certified. The verified credentials are the AWS Exam Readiness: Machine Learning - Specialty course and the HCIA-AI V3.5 course, as the December 2026 CV lists them.
 - Use "FCIS Team Finalist" for ArabCAB unless stronger placement evidence is available.
 
 ## Current Priorities
