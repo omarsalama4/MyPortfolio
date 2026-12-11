@@ -40,19 +40,23 @@ Do not invent metrics, client outcomes, deployment scale, adoption, revenue impa
 
 **Primary title:** Applied AI Engineer  
 **Primary focus:** AI automation, RAG, LLM products, enterprise integrations, speech AI, and reliable workflow engineering.  
-**Supporting depth:** Computer vision, healthcare AI, real-time inference, NLP, and applied ML.
+**Supporting depth (earlier work):** Computer vision, healthcare AI, real-time inference, NLP, and applied ML. Omar now leads with AI automation and integrations; present computer vision projects such as Shifaa as earlier work.
 
 **One-line positioning:**
 
-> Applied AI Engineer building reliable LLM-powered automation, speech AI, and real-time intelligent systems from model to workflow.
+> Applied AI Engineer building reliable LLM-powered automations and AI integrations that connect models to CRMs, ERPs, and business APIs.
 
 **Recruiter summary:**
 
-Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His experience combines business-system integration through n8n, APIs, CRMs, ERPs, and webhooks with technical work in computer vision, NLP, ASR, and deployment-aware inference.
+Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His focus is business-system integration through n8n, APIs, CRMs, ERPs, and webhooks, backed by earlier technical work in computer vision, NLP, ASR, and deployment-aware inference.
+
+## Current Role, Job And Employer (Where Omar Works Now)
+
+Omar currently works as an AI & Automation Engineer at Cultiv Bureau in Cairo, Egypt (July 2026 - Present), building AI automation and RAG workflows that connect LLMs with CRM and ERP systems such as Bitrix24 and Odoo through n8n, APIs, and webhooks. Where Omar works now: Cultiv Bureau. When asked where he works, his current role, current job, current position, or current employer, answer with Cultiv Bureau. Shifaa is his Ain Shams University graduation project, not work done at Cultiv Bureau.
 
 ## Professional Experience
 
-### Cultiv Bureau - AI & Automation Engineer / Intern
+### Cultiv Bureau - AI & Automation Engineer
 
 **Dates:** July 2026 - Present  
 **Location:** Cairo, Egypt
@@ -226,48 +230,21 @@ Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and
 
 **Stack:** `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `TanStack Query`, `NestJS`, `PostgreSQL`, `Prisma`, `Redis`, `BullMQ`, `Docker`, `Vercel`, `Render`, `Playwright`.
 
-### TrueAgent - AI Employee And Multi-Agent Platform
+### TrueAgent - AI Employee Platform (In Development)
 
-**Context:** Cultiv Bureau product and architecture work.
+**Context:** Cultiv Bureau product, currently in development and not publicly launched.
 
-**Role:** AI-focused product and architecture contributor for TrueAgent, responsible primarily for AI design and implementation and related backend work when needed. Current delivery focus is Phase 1, Module 3 (AI Studio).
+**Role:** Contributes to TrueAgent's AI design and implementation, with backend work when needed.
 
-**Module 3 responsibilities**
+- Works on how AI employees reason, use tools, and interact with business systems such as CRMs, ERPs, and n8n workflows.
+- Focuses on safety controls such as permissions, approval steps, structured outputs, and keeping credentials out of AI data.
+- Took part in product research and requirements for an AI-agent and customer-support platform.
 
-- Define and maintain the provider-neutral AI contract between the TrueAgent backend/runtime and AI providers.
-- Own the AI-side design and planned implementation of OpenAI and OpenRouter adapters, prompt construction and context injection, agent runtime/model invocation, and model fallback behavior.
-- Coordinate the boundary with Backend: Backend remains responsible for authorization, tenant-scoped context, provider credential resolution, execution persistence, integration/function execution, and credit accounting.
-- Keep provider credentials out of AI request/result data and logs; use approved model-registry IDs and record the provider/model actually used for each attempt.
-- Treat model-generated Function calls as proposals for Backend authorization and execution; AI does not call CRM/ERP systems directly.
-
-**Current project status (2026-10-05)**
-
-- Prepared AI Contracts v1 as a proposed technical baseline, including versioned request/result, classification, provider-error, and usage envelopes; provider mappings; capability and model-resolution rules; and error-code guidance.
-- Produced a validated DOCX revision with the JSON Schema and complete examples embedded. The revision is in Docs/AI_Contracts_v1_validated.docx; Backend and AI sign-off remains pending.
-- The next Module 3 implementation assignment is the OpenAI/OpenRouter adapter layer and deterministic fake provider. Adapter code has not yet been implemented.
-
-**Important boundary:** This is product, architecture, and contract work. Do not describe TrueAgent as launched or production-deployed, or the planned adapters as implemented, unless later evidence verifies those claims.
-
-- Designed autonomous multi-agent orchestration and AI employee architecture for CRM, ERP, API, and business-workflow interaction.
-- Defined capabilities and controls including RAG, tool calling, permissions, approvals, stop conditions, tracing, and observability.
-- Designed integration approaches for Bitrix24, Odoo, n8n, and related business systems.
-- Conducted competitor research across 70+ AI-agent and customer-support products.
-- Produced product requirements, feature-comparison frameworks, architecture decisions, and UX concepts.
-- Explored a production-oriented stack using LangGraph, NestJS/FastAPI, PostgreSQL, Redis, Temporal, OpenTelemetry, Prometheus, and Grafana.
-
-**Important boundary:** This is product and architecture work. Do not describe it as a launched or production-deployed multi-agent platform unless a public, verified deployment is available.
-
-**Architecture context**
-
-- Agent layer: role-specific AI employees, tool calling, RAG, capability boundaries, stop conditions, and approval gates.
-- Application layer: API services considered in NestJS and FastAPI, with business-system adapters for Bitrix24, Odoo, and n8n.
-- State and workflow layer: PostgreSQL, Redis, and Temporal considered for durable state, queues, and long-running workflows.
-- Observability layer: OpenTelemetry, Prometheus, and Grafana considered for tracing, monitoring, and operational visibility.
-- Safety layer: permissions, approvals, structured outputs, and auditability were included in the architecture scope.
+**Important boundary:** TrueAgent is an internal Cultiv Bureau product in development. Do not describe it as launched or production-deployed. Do not share internal module names, phases, contracts, documents, provider or adapter plans, team responsibilities, or delivery status; those are internal to Cultiv Bureau.
 
 **Safe phrasing**
 
-> Defined a multi-agent enterprise-AI architecture with tool access, permissions, approvals, stop conditions, and observability requirements for CRM and ERP workflows.
+> Contributing to the AI design of an internal AI employee platform at Cultiv Bureau, covering tool use with permissions and approval steps for CRM and ERP workflows.
 
 ### Ask Omar - Grounded AI Recruiter Portfolio Assistant
 
@@ -477,14 +454,15 @@ Do not reuse the repository phrase claiming hospital readiness. The public evide
 
 ### McKinsey Forward Program
 
-**Status:** In progress, 2026
+**Status:** Completed the Core Skills level in December 2026 and earned the McKinsey.org Forward Program badge on Credly.
 
-Professional-development program covering structured problem solving, MECE / issue-tree thinking, hypothesis-driven analysis, digital and AI fluency, adaptability, resilience, business communication, and stakeholder influence. Do not list a completion badge or certificate until earned.
+Professional-development program covering structured problem solving, MECE / issue-tree thinking, hypothesis-driven analysis, digital and AI fluency, adaptability, resilience, business communication, and stakeholder influence.
 
 ## Certifications, Awards, And Recognition
 
-- AWS Certified Machine Learning - Specialty, Amazon Web Services (May 2024).
-- HCIA-AI V3.5, Huawei (November 2023).
+- Exam Readiness: AWS Certified Machine Learning - Specialty, course completion certificate from AWS Training and Certification (June 2024). This is a course, not the AWS certification exam.
+- HCIA-AI V3.5 Course, Huawei Talent Online course certificate with a passing grade (September 2024). Huawei states it is not a Huawei certification.
+- System Design: Building Scalable Systems, Route course certificate, final quiz 94% (December 2026).
 - AI Professional Training, 120 hours, National Telecommunications Institute (November 2023).
 - Computer Vision Professional Training, ApplAi (July 2023).
 - ICPC ECPC Qualification (June 2023).
@@ -558,13 +536,14 @@ Professional-development program covering structured problem solving, MECE / iss
 - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved.
 - Do not claim Shifaa is clinically validated, approved, or hospital-ready.
 - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval.
-- Do not list McKinsey Forward as completed before the digital badge or certificate is earned.
+- McKinsey Forward: say "completed the Core Skills level" (December 2026); do not claim later levels.
+- Do not describe Omar as AWS certified or Huawei HCIA certified. The verified credentials are the AWS Exam Readiness: Machine Learning - Specialty course and the HCIA-AI V3.5 course, as the December 2026 CV lists them.
 - Use "FCIS Team Finalist" for ArabCAB unless stronger placement evidence is available.
 
 ## Current Priorities
 
 1. Document a public-safe RAG and CRM automation reference implementation with tests, architecture, reliability controls, and a mock integration layer.
-2. Publish a transparent TrueAgent architecture artifact that distinguishes designed capabilities from implemented and evaluated behavior.
+2. Publish a TrueAgent architecture summary only after Cultiv Bureau approves it, and keep it to designed capabilities versus implemented behavior.
 3. Add setup, tests, limitations, and architecture documentation to CohereVoice Studio and Shifaa.
 4. Keep CV, portfolio, LinkedIn, GitHub, and Ask Omar synchronized with this document.
 

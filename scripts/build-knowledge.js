@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
-const portfolioUrl = 'https://omarsalama4.github.io/MyPortfolio/';
+const portfolioUrl = 'https://www.omarsalama.online/';
 
 function stripHtml(html) {
   return html
