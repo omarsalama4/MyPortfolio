@@ -10,15 +10,15 @@
   <rect x="78" y="78" width="1044" height="474" rx="24" fill="rgba(17,24,39,.82)" stroke="rgba(226,232,240,.18)"/>
   <text x="130" y="190" fill="#f8fafc" font-family="Outfit, Inter, Arial, sans-serif" font-size="74" font-weight="800">Omar Salama</text>
   <text x="132" y="250" fill="#e0f2fe" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="28">Applied AI Engineer</text>
-  <text x="132" y="338" fill="#cbd5e1" font-family="Outfit, Inter, Arial, sans-serif" font-size="30">LLM products, RAG pipelines and AI automation,</text>
-  <text x="132" y="384" fill="#cbd5e1" font-family="Outfit, Inter, Arial, sans-serif" font-size="30">plus real-time computer vision for healthcare.</text>
+  <text x="132" y="338" fill="#cbd5e1" font-family="Outfit, Inter, Arial, sans-serif" font-size="30">AI automations and integrations that connect</text>
+  <text x="132" y="384" fill="#cbd5e1" font-family="Outfit, Inter, Arial, sans-serif" font-size="30">LLMs to CRMs, ERPs and business APIs.</text>
   <g font-family="Outfit, Inter, Arial, sans-serif" font-weight="800" font-size="27">
     <rect x="132" y="448" width="250" height="58" rx="29" fill="rgba(56,189,248,.14)" stroke="#38bdf8"/>
-    <text x="257" y="487" text-anchor="middle" fill="#e0f2fe">96.69% AUROC</text>
+    <text x="257" y="487" text-anchor="middle" fill="#e0f2fe">AI Automation</text>
     <rect x="402" y="448" width="160" height="58" rx="29" fill="rgba(34,197,94,.14)" stroke="#22c55e"/>
-    <text x="482" y="487" text-anchor="middle" fill="#bbf7d0">37+ FPS</text>
-    <rect x="582" y="448" width="200" height="58" rx="29" fill="rgba(250,204,21,.14)" stroke="#facc15"/>
-    <text x="682" y="487" text-anchor="middle" fill="#fef9c3">RAG + n8n</text>
+    <text x="482" y="487" text-anchor="middle" fill="#bbf7d0">RAG</text>
+    <rect x="582" y="448" width="240" height="58" rx="29" fill="rgba(250,204,21,.14)" stroke="#facc15"/>
+    <text x="702" y="487" text-anchor="middle" fill="#fef9c3">n8n + CRM</text>
   </g>
   <path d="M985 180 L1089 240 L1089 360 L985 420 L881 360 L881 240 Z" fill="none" stroke="url(#g)" stroke-width="8"/>
   <circle cx="985" cy="300" r="57" fill="url(#g)" opacity=".28"/>

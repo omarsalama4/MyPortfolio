@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T12:45:15.969Z",
+  "generatedAt": "2026-12-11T12:48:31.111Z",
   "chunks": [
     {
       "id": "portfolio:about",
       "source": "portfolio",
       "type": "about",
       "title": "About Me",
-      "content": "About Me Applied AI Engineer for AI Automation, AI/ML, and LLM product roles. Reliable AI automation. Product-minded engineering. Computer vision depth. I build applied AI systems that take research into usable products and workflows. My focus is computer vision, real-time inference, retrieval-augmented generation, and LLM-enabled automation backed by APIs and practical reliability controls. My flagship work is Shifaa, a privacy-first patient-monitoring platform. I worked on its real-time seizure-detection pipeline using Vision Transformers, Graph Neural Networks, OpenPose, ONNX Runtime, C++, and Python. I hold a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London (Class of 2026, GPA: 3.3/4.0). At Cultiv Bureau, I apply the same mindset to AI automation: n8n workflows, RAG, CRM integrations, APIs, webhooks, and production debugging. Computer Vision Healthcare AI RAG AI Automation Real-Time Inference",
+      "content": "About Me Applied AI Engineer for AI Automation, AI/ML, and LLM product roles. Reliable AI automation. Practical integrations. Product-minded engineering. I build applied AI systems that connect LLMs to the tools businesses already run on. My focus is AI automation, CRM and API integrations, retrieval-augmented generation, and the reliability controls that keep workflows working. At Cultiv Bureau, I design n8n workflows, RAG pipelines, and CRM integrations with Bitrix24, Odoo, webhooks, and REST/GraphQL APIs, and I debug them in production. I hold a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London (Class of 2026, GPA: 3.3/4.0). My earlier work was in computer vision, including Shifaa, my graduation project's real-time seizure-detection pipeline. AI Automation Integrations & APIs RAG LLM Products Computer Vision",
       "url": "https://www.omarsalama.online/#about",
       "metadata": {}
     },
@@ -24,29 +24,61 @@
       "source": "portfolio",
       "type": "project",
       "title": "Featured Projects",
-      "content": "Featured Projects Flagship AI systems presented as compact case studies for fast technical review. Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations. GenAI Hackathon | Career AI Bosla - AI Career Discovery & Growth Platform Conversational AI career-discovery platform offering adaptive discovery dialogues, explainable career matching, personalized roadmaps, habit tracking, and grounded AI mentorship. React TypeScript Vite FastAPI Python PostgreSQL pgvector LLM APIs Vercel Live App Case study details Problem Students, graduates, and career changers face fragmented advice and struggle to find clear, actionable career direction. Solution An adaptive conversational discovery flow providing grounded career matches, interactive roadmaps, and habit-based follow-through. Architecture React + Vite frontend paired with a modular FastAPI backend, SQL persistence, pgvector semantic search, and configurable LLM providers with fallback. Personalization Grounds recommendations and AI mentor responses in user discovery answers, uploaded career documents, and public GitHub profile context. Reliability Engineered with provider fallback handling, API error feedback, offline cached-data access, and regression testing. Delivery Deployed on Vercel with dedicated production web and API services built for the GenAI Hackathon. 1st Place | Computer Vision Fruit & Food Segmentation and Calorie Estimation Segmentation, classification, few-shot recognition, and calorie estimation using EfficientNet-B4 + DeepLabV3+. 97.69% Val IoU PyTorch EfficientNet-B4 DeepLabV3+ Few-shot Recognition Code Live Demo (may take 30s to wake) Case study details Problem Food analysis needs object-level recognition before calories can be estimated reliably. Solution Segment food regions, classify items, support few-shot recognition, then estimate calories. Results 97.69% Validation IoU and 1st Place in the Ain Shams CV Course Competition. Lessons Strong segmentation quality is the foundation for trustworthy downstream nutrition estimates. Medical Imaging Liver Tumor AI - Real-Time Detection & Segmentation PyTorch + U-Net liver tumor segmentation pipeline for unseen patients using strict patient-level validation. 95% Accuracy 91.7% Dice PyTorch U-Net Medical AI Segmentation Live Demo (may take 30s to wake) Code Case study details Problem Medical segmentation can look strong while leaking patient data across splits. Solution Patient-independent validation with a U-Net segmentation pipeline. Results 95% accuracy and 91.7% Dice score. Impact Healthcare AI proof point with a deployed demo and reproducible code. NLP Research Article Summarizer Chatbot Conversational summarization and question-generation chatbot using Gemini 2.5 Flash API. Gemini API Streamlit NLP Question Generation ROUGE Evaluation Live Demo (may take 30s to wake) Code Paper Case study details Problem Readers need fast, contextual summaries and follow-up questions from long articles. Solution A Streamlit chatbot that summarizes, extracts topics, and generates context-aware questions. Research Built during the MAHE internship and connected to an NLP summarization paper. Future Work Add richer evaluation dashboards and source-grounded answer tracing. Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows. LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products. AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks. AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact.",
+      "content": "Featured Projects AI automation, integrations, and LLM products first, followed by earlier computer vision and NLP work. AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks. AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact. LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products. GenAI Hackathon | Career AI Bosla - AI Career Discovery & Growth Platform Conversational AI career-discovery platform offering adaptive discovery dialogues, explainable career matching, personalized roadmaps, habit tracking, and grounded AI mentorship. React TypeScript Vite FastAPI Python PostgreSQL pgvector LLM APIs Vercel Live App Case study details Problem Students, graduates, and career changers face fragmented advice and struggle to find clear, actionable career direction. Solution An adaptive conversational discovery flow providing grounded career matches, interactive roadmaps, and habit-based follow-through. Architecture React + Vite frontend paired with a modular FastAPI backend, SQL persistence, pgvector semantic search, and configurable LLM providers with fallback. Personalization Grounds recommendations and AI mentor responses in user discovery answers, uploaded career documents, and public GitHub profile context. Reliability Engineered with provider fallback handling, API error feedback, offline cached-data access, and regression testing. Delivery Deployed on Vercel with dedicated production web and API services built for the GenAI Hackathon. Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows. Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations. 1st Place | Computer Vision Fruit & Food Segmentation and Calorie Estimation Segmentation, classification, few-shot recognition, and calorie estimation using EfficientNet-B4 + DeepLabV3+. 97.69% Val IoU PyTorch EfficientNet-B4 DeepLabV3+ Few-shot Recognition Code Live Demo (may take 30s to wake) Case study details Problem Food analysis needs object-level recognition before calories can be estimated reliably. Solution Segment food regions, classify items, support few-shot recognition, then estimate calories. Results 97.69% Validation IoU and 1st Place in the Ain Shams CV Course Competition. Lessons Strong segmentation quality is the foundation for trustworthy downstream nutrition estimates. Medical Imaging Liver Tumor AI - Real-Time Detection & Segmentation PyTorch + U-Net liver tumor segmentation pipeline for unseen patients using strict patient-level validation. 95% Accuracy 91.7% Dice PyTorch U-Net Medical AI Segmentation Live Demo (may take 30s to wake) Code Case study details Problem Medical segmentation can look strong while leaking patient data across splits. Solution Patient-independent validation with a U-Net segmentation pipeline. Results 95% accuracy and 91.7% Dice score. Impact Healthcare AI proof point with a deployed demo and reproducible code. NLP Research Article Summarizer Chatbot Conversational summarization and question-generation chatbot using Gemini 2.5 Flash API. Gemini API Streamlit NLP Question Generation ROUGE Evaluation Live Demo (may take 30s to wake) Code Paper Case study details Problem Readers need fast, contextual summaries and follow-up questions from long articles. Solution A Streamlit chatbot that summarizes, extracts topics, and generates context-aware questions. Research Built during the MAHE internship and connected to an NLP summarization paper. Future Work Add richer evaluation dashboards and source-grounded answer tracing.",
       "url": "https://www.omarsalama.online/#projects",
       "metadata": {}
     },
     {
-      "id": "portfolio:project:shifaa-ai-based-patient-monitoring-platform",
+      "id": "portfolio:project:bitrix24-stage-gate-crm-operations-app",
       "source": "portfolio",
       "type": "project",
-      "title": "Shifaa - AI-Based Patient Monitoring Platform",
-      "content": "Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations.",
-      "url": "https://github.com/omarelnokrashy/Shifaa-AI-Based-Patient-Monitoring-System/tree/Windows-Deployment",
+      "title": "Bitrix24 Stage-Gate & CRM Operations App",
+      "content": "AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks.",
+      "url": "https://www.omarsalama.online/#projects",
       "metadata": {
-        "badge": "Graduation Project | Healthcare AI",
-        "image": "imgs/shifaa.jpeg",
+        "badge": "AI Automation | CRM Operations",
         "technologies": [
-          "PyTorch",
-          "OpenCV",
-          "ONNX Runtime",
-          "C++",
-          "Python",
-          "ViViT",
-          "GNN",
-          "OpenPose"
+          "JavaScript",
+          "Bitrix24 API",
+          "Vercel",
+          "Upstash Redis",
+          "Vercel Queue"
+        ]
+      }
+    },
+    {
+      "id": "portfolio:project:sanitized-n8n-workflow-templates",
+      "source": "portfolio",
+      "type": "project",
+      "title": "Sanitized n8n Workflow Templates",
+      "content": "AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact.",
+      "url": "https://github.com/omarsalama4/n8n-workflows",
+      "metadata": {
+        "badge": "AI Automation",
+        "technologies": [
+          "n8n",
+          "LLM Workflows",
+          "REST APIs",
+          "Webhooks",
+          "JSON Validation"
+        ]
+      }
+    },
+    {
+      "id": "portfolio:project:grounded-portfolio-assistant",
+      "source": "portfolio",
+      "type": "project",
+      "title": "Grounded Portfolio Assistant",
+      "content": "LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products.",
+      "url": "https://github.com/omarsalama4/MyPortfolio",
+      "metadata": {
+        "badge": "LLM Product Engineering",
+        "technologies": [
+          "OpenAI API",
+          "Grounded Retrieval",
+          "Serverless API",
+          "Route Tests",
+          "Diagnostics"
         ]
       }
     },
@@ -69,6 +101,46 @@
           "pgvector",
           "LLM APIs",
           "Vercel"
+        ]
+      }
+    },
+    {
+      "id": "portfolio:project:coherevoice-studio",
+      "source": "portfolio",
+      "type": "project",
+      "title": "CohereVoice Studio",
+      "content": "Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows.",
+      "url": "https://github.com/omarsalama4/coherevoice-studio",
+      "metadata": {
+        "badge": "Speech AI / LLM Product",
+        "technologies": [
+          "Cohere Transcribe",
+          "Streamlit",
+          "pyannote.audio",
+          "wav2vec 2.0",
+          "FFmpeg"
+        ]
+      }
+    },
+    {
+      "id": "portfolio:project:shifaa-ai-based-patient-monitoring-platform",
+      "source": "portfolio",
+      "type": "project",
+      "title": "Shifaa - AI-Based Patient Monitoring Platform",
+      "content": "Graduation Project | Healthcare AI Shifaa - AI-Based Patient Monitoring Platform Shifaa team at the ASU Graduation Project Expo Production-grade, privacy-first hospital monitoring platform unifying a grounded medical AI assistant with real-time detection for cardiac arrhythmia, patient falls, and epileptic seizures. 96.69% AUROC 90.18% F1 37+ FPS PyTorch OpenCV ONNX Runtime C++ Python ViViT GNN OpenPose Repo Demo Paper Case study details Problem Hospitals need fast, on-premises patient monitoring without leaking sensitive data. Solution A role-aware interface with three detection pipelines and a grounded medical assistant. Architecture Series-gated ViViT + GNN seizure pipeline with OpenPose, ONNX Runtime, C++, and Python. Results 96.69% AUROC, 90.18% F1-score, 37+ FPS, and pre-clinical seizure alerts. Impact Designed for privacy-first, fully on-premises hospital deployment and presented to faculty, industry professionals, and recruiters at the ASU GP Expo. Future Work Clinical validation, alert workflow hardening, and broader hospital integrations.",
+      "url": "https://github.com/omarelnokrashy/Shifaa-AI-Based-Patient-Monitoring-System/tree/Windows-Deployment",
+      "metadata": {
+        "badge": "Graduation Project | Healthcare AI",
+        "image": "imgs/shifaa.jpeg",
+        "technologies": [
+          "PyTorch",
+          "OpenCV",
+          "ONNX Runtime",
+          "C++",
+          "Python",
+          "ViViT",
+          "GNN",
+          "OpenPose"
         ]
       }
     },
@@ -125,83 +197,11 @@
       }
     },
     {
-      "id": "portfolio:project:coherevoice-studio",
-      "source": "portfolio",
-      "type": "project",
-      "title": "CohereVoice Studio",
-      "content": "Speech AI / LLM Product CohereVoice Studio An advanced speech-recognition, broadcast-subtitle, and meeting-intelligence suite with Egyptian Arabic-aware model routing. Cohere Transcribe Streamlit pyannote.audio wav2vec 2.0 FFmpeg Code Case study details Capabilities Generates broadcast-ready subtitles, multilingual transcripts, speaker labels, and structured meeting notes. Architecture Routes media by language, then combines ASR, diarization, word alignment, subtitle splitting, and translation. Delivery Available through a Streamlit studio and a scriptable CLI for repeatable media-processing workflows.",
-      "url": "https://github.com/omarsalama4/coherevoice-studio",
-      "metadata": {
-        "badge": "Speech AI / LLM Product",
-        "technologies": [
-          "Cohere Transcribe",
-          "Streamlit",
-          "pyannote.audio",
-          "wav2vec 2.0",
-          "FFmpeg"
-        ]
-      }
-    },
-    {
-      "id": "portfolio:project:grounded-portfolio-assistant",
-      "source": "portfolio",
-      "type": "project",
-      "title": "Grounded Portfolio Assistant",
-      "content": "LLM Product Engineering Grounded Portfolio Assistant A portfolio assistant that answers from verified CV, professional context, portfolio, and GitHub knowledge with server-side OpenAI calls. OpenAI API Grounded Retrieval Serverless API Route Tests Diagnostics Code Try Assistant Case study details Scope Answers only from verified professional material instead of open-ended web knowledge. Reliability Uses route tests, provider diagnostics, conversation context, and a verified fallback path. Lesson Grounding and deterministic handling matter as much as the model response in recruiter-facing AI products.",
-      "url": "https://github.com/omarsalama4/MyPortfolio",
-      "metadata": {
-        "badge": "LLM Product Engineering",
-        "technologies": [
-          "OpenAI API",
-          "Grounded Retrieval",
-          "Serverless API",
-          "Route Tests",
-          "Diagnostics"
-        ]
-      }
-    },
-    {
-      "id": "portfolio:project:bitrix24-stage-gate-crm-operations-app",
-      "source": "portfolio",
-      "type": "project",
-      "title": "Bitrix24 Stage-Gate & CRM Operations App",
-      "content": "AI Automation | CRM Operations Bitrix24 Stage-Gate & CRM Operations App Production Bitrix24 custom app guiding teams through conditional Deal, Invoice, and Renewal stage gates with concurrent-edit verification, dropdown syncing, and automated queue recovery. JavaScript Bitrix24 API Vercel Upstash Redis Vercel Queue Case study details Problem CRM teams needed stage-specific validation across Deals, Invoices, and Renewals without relying on manual field checks. Solution Built an embedded Bitrix24 popup workflow that pre-fills mapped fields, enforces conditional requirements, and syncs dropdown choices. Architecture JavaScript frontend and Vercel serverless functions backed by Bitrix24 APIs, Upstash Redis, and Vercel Queue. Reliability Added concurrent-edit detection, delayed 30-second gate cleanup, retry-capped audit comments, and scheduled recovery checks.",
-      "url": "https://www.omarsalama.online/#projects",
-      "metadata": {
-        "badge": "AI Automation | CRM Operations",
-        "technologies": [
-          "JavaScript",
-          "Bitrix24 API",
-          "Vercel",
-          "Upstash Redis",
-          "Vercel Queue"
-        ]
-      }
-    },
-    {
-      "id": "portfolio:project:sanitized-n8n-workflow-templates",
-      "source": "portfolio",
-      "type": "project",
-      "title": "Sanitized n8n Workflow Templates",
-      "content": "AI Automation Sanitized n8n Workflow Templates Public, credential-free workflow templates that demonstrate the building blocks behind LLM-enabled automation. n8n LLM Workflows REST APIs Webhooks JSON Validation View Templates Case study details Purpose Share inspectable workflow patterns without exposing customer data, credentials, or employer-specific logic. Focus Automation composition, API/webhook integration, structured data handling, and failure-aware workflow design. Relevance Supports an Applied AI and AI Automation engineering profile with a public implementation artifact.",
-      "url": "https://github.com/omarsalama4/n8n-workflows",
-      "metadata": {
-        "badge": "AI Automation",
-        "technologies": [
-          "n8n",
-          "LLM Workflows",
-          "REST APIs",
-          "Webhooks",
-          "JSON Validation"
-        ]
-      }
-    },
-    {
       "id": "portfolio:skills",
       "source": "portfolio",
       "type": "skill",
       "title": "Technical Skills",
-      "content": "Technical Skills Core strengths for Applied AI, AI/ML, Computer Vision, and AI Automation roles. Programming Languages Python C++ TypeScript JavaScript C# Dart SQL AI & Machine Learning PyTorch TensorFlow Scikit-learn Hugging Face Transformers ONNX Runtime Graph Neural Networks Vision Transformers Computer Vision & NLP OpenCV Image Segmentation Object Detection Pose Estimation Optical Flow 3D Vision Transformers Gemini API RAG & AI Automation n8n RAG Prompt Engineering Embeddings Vector Similarity Search pgvector REST / GraphQL APIs Webhooks Bitrix24 CRM Odoo Zoho Mail WhatsApp Cloud API JSON Validation Retry & Fallback Handling Data, Cloud & Engineering FastAPI PostgreSQL Vercel Upstash Redis Vercel Queue Pandas NumPy AWS SageMaker AWS Lambda Data Preprocessing Streamlit Git Linux Docker OOP Data Structures & Algorithms Leadership & Research Technical Leadership Cross-functional Collaboration Public Speaking Problem Solving Curriculum Design Research Writing",
+      "content": "Technical Skills Core strengths for Applied AI, AI Automation, and integration roles, with a computer vision background. Programming Languages Python C++ TypeScript JavaScript C# Dart SQL AI & Machine Learning PyTorch TensorFlow Scikit-learn Hugging Face Transformers ONNX Runtime Graph Neural Networks Vision Transformers Computer Vision & NLP OpenCV Image Segmentation Object Detection Pose Estimation Optical Flow 3D Vision Transformers Gemini API RAG & AI Automation n8n RAG Prompt Engineering Embeddings Vector Similarity Search pgvector REST / GraphQL APIs Webhooks Bitrix24 CRM Odoo Zoho Mail WhatsApp Cloud API JSON Validation Retry & Fallback Handling Data, Cloud & Engineering FastAPI PostgreSQL Vercel Upstash Redis Vercel Queue Pandas NumPy AWS SageMaker AWS Lambda Data Preprocessing Streamlit Git Linux Docker OOP Data Structures & Algorithms Leadership & Research Technical Leadership Cross-functional Collaboration Public Speaking Problem Solving Curriculum Design Research Writing",
       "url": "https://www.omarsalama.online/#skills",
       "metadata": {}
     },
@@ -237,7 +237,7 @@
       "source": "cv",
       "type": "cv",
       "title": "Omar Salama CV",
-      "content": "OMAR SALAMA Applied AI Engineer | LLM Products, RAG and AI Automation Cairo, Egypt | omarsalama117@gmail.com | +20 102 498 0973 linkedin.com/in/omar-mohamed-salama | github.com/omarsalama4 | omarsalama.online SUMMARY Applied AI Engineer building LLM products, RAG pipelines and AI automation for business workflows. Connects LLMs to CRM and ERP platforms and APIs with structured outputs, validation and fallbacks for reliable production use. Background in machine learning, NLP and real-time computer vision, from model development to deployment. EXPERIENCE AI & Automation Engineer, Cultiv Bureau Jul 2026 – Present | Cairo, Egypt  Build n8n workflows that route CRM leads with LLM intent classification across Bitrix24, Odoo and WhatsApp Cloud API.  Built RAG and OCR pipelines (embeddings, similarity search, Cloud Vision) grounding answers in Arabic and English docs.  Cut response errors and token cost with structured prompts, JSON Schema validation, fallbacks and API retry handling.  Work directly with clients to turn operational requirements into reliable automation and AI features. Freelance AI Automation Engineer Nov 2026 – Present  Building an AI automation MVP for a real-estate opportunity platform. NLP Research Assistant, Manipal Academy of Higher Education Jul 2025 – Sep 2025 | Manipal, India  Researched multimodal credit-risk scoring using BERT embeddings, feature fusion, SHAP/LIME and LayoutLMv3/Donut.  Co-authored an NLP text-summarization research paper under Prof. Ramakrishna. AI & Machine Learning Trainee, Digital Egypt Pioneers Initiative (DEPI) Jul 2025 – Jan 2026 | Cairo, Egypt  Intensive training in machine learning, deep learning, data engineering and deployment, with end-to-end projects. PROJECTS Shifaa: AI Patient Monitoring (graduation project) | GitHub Oct 2025 – Jul 2026  Engineered real-time seizure detection (ViViT, GNNs, OpenPose, ONNX, C++): 96.69% AUROC, 90.18% F1, 37+ FPS. Bosla: AI Career Discovery Platform (GenAI Hackathon MVP) Sep 2026 – Present  Co-developed a career-discovery platform (React, TypeScript, FastAPI) with AI personalization and provider fallback. TrueAgent: AI Employee Platform (in development), Cultiv Bureau Aug 2026 – Present  Contribute to the AI design: tool use with permissions and approval steps for CRM and ERP workflows. CohereVoice Studio: Speech AI and Meeting Intelligence | GitHub Aug 2026 – Sep 2026  Extended an ASR and diarization pipeline into bilingual subtitles and LLM meeting minutes, with a Streamlit UI and CLI. EDUCATION B.Sc. Computer Science & Artificial Intelligence (Dual Degree) Sep 2022 – Jul 2026 Ain Shams University & University of East London | Cairo, Egypt | GPA 3.3/4.0 SKILLS Agentic AI & LLMs: RAG, multi-agent orchestration, LangGraph, tool calling, prompt engineering, MCP AI/ML, CV & NLP: PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, OpenCV, Vision Transformers Automation & Integration: n8n, Bitrix24, Odoo, REST/GraphQL APIs, webhooks, JSON Schema Programming & Infrastructure: Python, C++, TypeScript, PostgreSQL, Docker, AWS, Git CERTIFICATIONS, COURSES & AWARDS Certifications: System Design: Building Scalable Systems, Route (Dec 2026) • McKinsey.org Forward Program (Dec 2026) Courses: AWS Exam Readiness: Machine Learning – Specialty (Jun 2024) • Huawei HCIA-AI V3.5 course (Sep 2024) Awards: ArabCAB 2026 Finalist, Ain Shams University FCIS team",
+      "content": "OMAR SALAMA Applied AI Engineer | AI Automation, Integrations and RAG Cairo, Egypt | omarsalama117@gmail.com | +20 102 498 0973 linkedin.com/in/omar-mohamed-salama | github.com/omarsalama4 | omarsalama.online SUMMARY Applied AI Engineer building AI automations and integrations that connect LLMs to CRMs, ERPs and business APIs. Designs n8n workflows, RAG pipelines and LLM features with structured outputs, validation and fallbacks so they run reliably in production. Background in machine learning and NLP, with earlier work in computer vision. EXPERIENCE AI & Automation Engineer, Cultiv Bureau Jul 2026 – Present | Cairo, Egypt  Build n8n workflows that route CRM leads with LLM intent classification across Bitrix24, Odoo and WhatsApp Cloud API.  Built RAG and OCR pipelines (embeddings, similarity search, Cloud Vision) grounding answers in Arabic and English docs.  Cut response errors and token cost with structured prompts, JSON Schema validation, fallbacks and API retry handling.  Built a client Bitrix24 stage-gate app end to end for deals, invoices and renewals, using serverless functions and Redis.  Work directly with clients to turn operational requirements into reliable automation and AI features. Freelance AI Automation Engineer Nov 2026 – Present  Building an AI automation MVP for a real-estate opportunity platform. NLP Research Assistant, Manipal Academy of Higher Education Jul 2025 – Sep 2025 | Manipal, India  Researched multimodal credit-risk scoring (BERT, feature fusion, SHAP/LIME) and co-authored a summarization paper. AI & Machine Learning Trainee, Digital Egypt Pioneers Initiative (DEPI) Jul 2025 – Jan 2026 | Cairo, Egypt PROJECTS TrueAgent: AI Employee Platform (in development), Cultiv Bureau Aug 2026 – Present  Contribute to the AI design: tool use with permissions and approval steps for CRM and ERP workflows. Ask Omar: Grounded AI Portfolio Assistant | GitHub Jul 2026 – Aug 2026  Built a recruiter-facing assistant that grounds LLM answers in verified CV and project context, with model fallbacks. Bosla: AI Career Discovery Platform (GenAI Hackathon MVP) Sep 2026 – Present  Co-developed a career-discovery platform (React, TypeScript, FastAPI) with AI personalization and provider fallback. CohereVoice Studio: Speech AI and Meeting Intelligence | GitHub Aug 2026 – Sep 2026  Extended an ASR and diarization pipeline into bilingual subtitles and LLM meeting minutes, with a Streamlit UI and CLI. Shifaa: AI Patient Monitoring (graduation project, computer vision) | GitHub Oct 2025 – Jul 2026  Engineered real-time seizure detection (ViViT, GNNs, OpenPose, ONNX, C++): 96.69% AUROC, 90.18% F1, 37+ FPS. EDUCATION B.Sc. Computer Science & AI (Dual Degree), Ain Shams University & University of East London GPA 3.3/4.0 | 2022 – 2026 SKILLS Automation & Integration: n8n, Bitrix24, Odoo, REST/GraphQL APIs, webhooks, JSON Schema, WhatsApp Cloud API Agentic AI & LLMs: RAG, multi-agent orchestration, LangGraph, tool calling, prompt engineering, MCP Programming & Infrastructure: Python, TypeScript, JavaScript, C++, PostgreSQL, Docker, AWS, Git ML, NLP & Computer Vision: PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, OpenCV CERTIFICATIONS, COURSES & AWARDS Certifications: System Design: Building Scalable Systems, Route (Dec 2026) • McKinsey.org Forward Program (Dec 2026) Courses: AWS Exam Readiness: Machine Learning – Specialty (Jun 2024) • Huawei HCIA-AI V3.5 course (Sep 2024) Awards: ArabCAB 2026 Finalist, Ain Shams University FCIS team",
       "url": "/OMAR%20SALAMA%20CV.pdf",
       "metadata": {
         "generatedFrom": "OMAR SALAMA CV.pdf"
@@ -278,7 +278,7 @@
       "source": "professional-context",
       "type": "professional-context",
       "title": "Professional Context: Canonical Positioning",
-      "content": "Canonical Positioning Primary title: Applied AI Engineer Primary focus: AI automation, RAG, LLM products, enterprise integrations, speech AI, and reliable workflow engineering. Supporting depth: Computer vision, healthcare AI, real-time inference, NLP, and applied ML. One-line positioning: Applied AI Engineer building reliable LLM-powered automation, speech AI, and real-time intelligent systems from model to workflow. Recruiter summary: Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His experience combines business-system integration through n8n, APIs, CRMs, ERPs, and webhooks with technical work in computer vision, NLP, ASR, and deployment-aware inference.",
+      "content": "Canonical Positioning Primary title: Applied AI Engineer Primary focus: AI automation, RAG, LLM products, enterprise integrations, speech AI, and reliable workflow engineering. Supporting depth (earlier work): Computer vision, healthcare AI, real-time inference, NLP, and applied ML. Omar now leads with AI automation and integrations; present computer vision projects such as Shifaa as earlier work. One-line positioning: Applied AI Engineer building reliable LLM-powered automations and AI integrations that connect models to CRMs, ERPs, and business APIs. Recruiter summary: Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His focus is business-system integration through n8n, APIs, CRMs, ERPs, and webhooks, backed by earlier technical work in computer vision, NLP, ASR, and deployment-aware inference.",
       "metadata": {
         "generatedFrom": "docs/professional-context.md"
       }

@@ -40,15 +40,15 @@ Do not invent metrics, client outcomes, deployment scale, adoption, revenue impa
 
 **Primary title:** Applied AI Engineer  
 **Primary focus:** AI automation, RAG, LLM products, enterprise integrations, speech AI, and reliable workflow engineering.  
-**Supporting depth:** Computer vision, healthcare AI, real-time inference, NLP, and applied ML.
+**Supporting depth (earlier work):** Computer vision, healthcare AI, real-time inference, NLP, and applied ML. Omar now leads with AI automation and integrations; present computer vision projects such as Shifaa as earlier work.
 
 **One-line positioning:**
 
-> Applied AI Engineer building reliable LLM-powered automation, speech AI, and real-time intelligent systems from model to workflow.
+> Applied AI Engineer building reliable LLM-powered automations and AI integrations that connect models to CRMs, ERPs, and business APIs.
 
 **Recruiter summary:**
 
-Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His experience combines business-system integration through n8n, APIs, CRMs, ERPs, and webhooks with technical work in computer vision, NLP, ASR, and deployment-aware inference.
+Omar Salama is an Applied AI Engineer with a dual degree in Computer Science and Artificial Intelligence from Ain Shams University and the University of East London. He builds LLM-enabled automation, RAG pipelines, document-intelligence workflows, speech AI applications, and real-time ML systems. His focus is business-system integration through n8n, APIs, CRMs, ERPs, and webhooks, backed by earlier technical work in computer vision, NLP, ASR, and deployment-aware inference.
 
 ## Current Role, Job And Employer (Where Omar Works Now)
 
