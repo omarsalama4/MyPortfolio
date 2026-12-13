@@ -34,7 +34,7 @@ Configure these only in the server environment, such as Vercel. Never place API 
 LLM_PROVIDER=openai
 LLM_API_KEY=your_openai_api_key
 LLM_BASE_URL=https://api.openai.com/v1
-LLM_MODEL=gpt-5-nano
+LLM_MODEL=gpt-6-luna
 ```
 
 The equivalent `OPENAI_API_KEY`, `OPENAI_BASE_URL`, and `OPENAI_MODEL` aliases are also supported. See [.env.example](.env.example) for the complete configuration list.

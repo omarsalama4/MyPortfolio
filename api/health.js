@@ -11,7 +11,7 @@ export default function handler(req, res) {
     const baseUrl = (process.env.OPENAI_BASE_URL || process.env.LLM_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
     body.provider = (process.env.LLM_PROVIDER || process.env.OPENAI_PROVIDER || 'openai').trim().toLowerCase();
     body.baseUrl = baseUrl;
-    body.model = process.env.OPENAI_MODEL || process.env.LLM_MODEL || 'gpt-5-nano';
+    body.model = process.env.OPENAI_MODEL || process.env.LLM_MODEL || 'gpt-6-luna';
   }
 
   res.setHeader('Cache-Control', 'no-store');

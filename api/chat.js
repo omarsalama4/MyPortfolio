@@ -9,7 +9,7 @@ const MAX_HISTORY_MESSAGES = 6;
 const MAX_CONTEXT_CHARS = 5200;
 const MAX_CONTEXT_CHUNK_CHARS = 760;
 const MAX_ANSWER_WORDS = 100;
-const DEFAULT_MODEL = 'gpt-5-nano';
+const DEFAULT_MODEL = 'gpt-6-luna';
 const DEFAULT_BASE_URL = 'https://api.openai.com/v1';
 const UNKNOWN_ANSWER = "I don't have verified information about that in Omar's portfolio, CV, or GitHub.";
 const GREETING_ANSWER = "Hi, I'm Omar Salama's AI Portfolio Assistant. Ask me about Omar's AI projects, skills, experience, education, certifications, or GitHub work.";
@@ -171,12 +171,15 @@ async function callLlm(messages, requestId) {
   const timeout = setTimeout(() => controller.abort(), 30_000);
 
   try {
+    // GPT-5 and GPT-6 models are reasoning models: they take max_completion_tokens
+    // and reject temperature/max_tokens. GPT-6 dropped 'minimal'; 'none' is the lowest effort.
     const isGpt5Model = /^gpt-5(?:[.-]|$)/i.test(model);
+    const isGpt6Model = /^gpt-6(?:[.-]|$)/i.test(model);
     const requestBody = {
       model,
       messages,
-      ...(isGpt5Model
-        ? { reasoning_effort: 'minimal', max_completion_tokens: 300 }
+      ...(isGpt5Model || isGpt6Model
+        ? { reasoning_effort: isGpt6Model ? 'none' : 'minimal', max_completion_tokens: 300 }
         : { temperature: 0.2, max_tokens: 300 })
     };
     const response = await fetch(`${baseUrl}/chat/completions`, {
