@@ -483,7 +483,7 @@ Diploma on taking AI from notebook to production: production Python project stru
 
 ### McKinsey Forward Program
 
-**Status:** Completed the Core Skills level in December 2026 and earned the McKinsey.org Forward Program badge on Credly.
+**Status:** Completed the McKinsey.org Forward program and graduated in December 2026 (graduation notice Dec 21, 2026); earned the McKinsey.org Forward Program badge on Credly (issued Dec 7, 2026, public: https://www.credly.com/badges/d9908d3b-cc2c-405b-b976-55e48ba9989f).
 
 Professional-development program covering structured problem solving, MECE / issue-tree thinking, hypothesis-driven analysis, digital and AI fluency, adaptability, resilience, business communication, and stakeholder influence.
 
@@ -565,7 +565,7 @@ Professional-development program covering structured problem solving, MECE / iss
 - Do not claim cloud deployment, production scale, cost savings, or model quality metrics unless they are documented and approved.
 - Do not claim Shifaa is clinically validated, approved, or hospital-ready.
 - Do not call the portfolio assistant a vector-database RAG system unless the implementation uses vector retrieval.
-- McKinsey Forward: say "completed the Core Skills level" (December 2026); do not claim later levels.
+- McKinsey Forward: say "completed the McKinsey.org Forward program" (graduated December 2026); do not claim the Network Level.
 - Do not describe Omar as AWS certified or Huawei HCIA certified. The verified credentials are the AWS Exam Readiness: Machine Learning - Specialty course and the HCIA-AI V3.5 course, as the December 2026 CV lists them.
 - Use "FCIS Team Finalist" for ArabCAB unless stronger placement evidence is available.
 
